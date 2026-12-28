@@ -40,24 +40,189 @@
     --typo-h2: 2.5rem;
     --typo-h1: 3rem;
     --typo-h0: 3.5rem;
+    --typo-subhero: 4rem;
     --typo-hero: 6rem;
+    --typo-ultrahero: 9rem;
 
     /* VARIABLES - ESTILOS ********/
     --border-width-1: 1px;
 }
 
-/* DESCARGANDO */
-@font-face{
-    font-family: "Inter Tight";
-    src: url(fonts/InterTight.ttf);
+/* BACK-UP TYPOGRAPHIES  */
+
+/* inter-tight-300 - latin */
+@font-face {
+  font-display: swap;
+  font-family: 'Inter Tight';
+  font-style: normal;
+  font-weight: 300;
+  src: url('../fonts/inter-tight/inter-tight-v9-latin-300.woff2') format('woff2'); 
 }
 
-/* TODO DE UNA */
-/* GOOGLE WEBFONTS HELPER */
-/*
-1. copiar codigo CSS 
-2. descargar en carpeta
-*/
+/* inter-tight-300italic - latin */
+@font-face {
+  font-display: swap;
+  font-family: 'Inter Tight';
+  font-style: italic;
+  font-weight: 300;
+  src: url('../fonts/inter-tight/inter-tight-v9-latin-300italic.woff2') format('woff2'); 
+}
+
+/* inter-tight-regular - latin */
+@font-face {
+  font-display: swap;
+  font-family: 'Inter Tight';
+  font-style: normal;
+  font-weight: 400;
+  src: url('../fonts/inter-tight/inter-tight-v9-latin-regular.woff2') format('woff2'); 
+}
+
+/* inter-tight-italic - latin */
+@font-face {
+  font-display: swap;
+  font-family: 'Inter Tight';
+  font-style: italic;
+  font-weight: 400;
+  src: url('../fonts/inter-tight/inter-tight-v9-latin-italic.woff2') format('woff2'); 
+}
+
+/* inter-tight-500 - latin */
+@font-face {
+  font-display: swap;
+  font-family: 'Inter Tight';
+  font-style: normal;
+  font-weight: 500;
+  src: url('../fonts/inter-tight/inter-tight-v9-latin-500.woff2') format('woff2'); 
+}
+
+/* inter-tight-500italic - latin */
+@font-face {
+  font-display: swap;
+  font-family: 'Inter Tight';
+  font-style: italic;
+  font-weight: 500;
+  src: url('../fonts/inter-tight/inter-tight-v9-latin-500italic.woff2') format('woff2'); 
+}
+
+/* inter-tight-600 - latin */
+@font-face {
+  font-display: swap;
+  font-family: 'Inter Tight';
+  font-style: normal;
+  font-weight: 600;
+  src: url('../fonts/inter-tight/inter-tight-v9-latin-600.woff2') format('woff2'); 
+}
+
+/* inter-tight-600italic - latin */
+@font-face {
+  font-display: swap;
+  font-family: 'Inter Tight';
+  font-style: italic;
+  font-weight: 600;
+  src: url('../fonts/inter-tight/inter-tight-v9-latin-600italic.woff2') format('woff2'); 
+}
+
+/* special-gothic-expanded-one-regular - latin */
+@font-face {
+  font-display: swap; 
+  font-family: 'Special Gothic Expanded One';
+  font-style: normal;
+  font-weight: 400;
+  src: url('../fonts/special-gothic-expanded-one/special-gothic-expanded-one-v2-latin-regular.woff2') format('woff2'); 
+}
+
+/* montserrat-300 - latin */
+@font-face {
+  font-display: swap; 
+  font-family: 'Montserrat';
+  font-style: normal;
+  font-weight: 300;
+  src: url('../fonts/montserrat/montserrat-v31-latin-300.woff2') format('woff2');
+}
+
+/* montserrat-300italic - latin */
+@font-face {
+  font-display: swap; 
+  font-family: 'Montserrat';
+  font-style: italic;
+  font-weight: 300;
+  src: url('../fonts/montserrat/montserrat-v31-latin-300italic.woff2') format('woff2');
+}
+
+/* montserrat-regular - latin */
+@font-face {
+  font-display: swap; 
+  font-family: 'Montserrat';
+  font-style: normal;
+  font-weight: 400;
+  src: url('../fonts/montserrat/montserrat-v31-latin-regular.woff2') format('woff2');
+}
+
+/* montserrat-italic - latin */
+@font-face {
+  font-display: swap; 
+  font-family: 'Montserrat';
+  font-style: italic;
+  font-weight: 400;
+  src: url('../fonts/montserrat/montserrat-v31-latin-italic.woff2') format('woff2');
+}
+
+/* montserrat-500 - latin */
+@font-face {
+  font-display: swap; 
+  font-family: 'Montserrat';
+  font-style: normal;
+  font-weight: 500;
+  src: url('../fonts/montserrat/montserrat-v31-latin-500.woff2') format('woff2');
+}
+
+/* montserrat-500italic - latin */
+@font-face {
+  font-display: swap; 
+  font-family: 'Montserrat';
+  font-style: italic;
+  font-weight: 500;
+  src: url('../fonts/montserrat/montserrat-v31-latin-500italic.woff2') format('woff2');
+}
+
+/* montserrat-600 - latin */
+@font-face {
+  font-display: swap; 
+  font-family: 'Montserrat';
+  font-style: normal;
+  font-weight: 600;
+  src: url('../fonts/montserrat/montserrat-v31-latin-600.woff2') format('woff2');
+}
+
+/* montserrat-600italic - latin */
+@font-face {
+  font-display: swap; 
+  font-family: 'Montserrat';
+  font-style: italic;
+  font-weight: 600;
+  src: url('../fonts/montserrat/montserrat-v31-latin-600italic.woff2') format('woff2');
+}
+
+/* montserrat-700 - latin */
+@font-face {
+  font-display: swap; 
+  font-family: 'Montserrat';
+  font-style: normal;
+  font-weight: 700;
+  src: url('../fonts/montserrat/montserrat-v31-latin-700.woff2') format('woff2');
+}
+
+/* montserrat-700italic - latin */
+@font-face {
+  font-display: swap; 
+  font-family: 'Montserrat';
+  font-style: italic;
+  font-weight: 700;
+  src: url('../fonts/montserrat/montserrat-v31-latin-700italic.woff2') format('woff2');
+}
+
+
+
 
 *,
 *::before,
@@ -295,10 +460,6 @@ font-family: "Montserrat", sans-serif;
     .Link-s-label {
         text-decoration: underline;
     }
-
-    .Icon-s--drop {
-        transform: translate(0px, 3px);
-    }
 }
 
 .Link-m {
@@ -398,6 +559,13 @@ font-family: "Montserrat", sans-serif;
     .Icon-l {
         fill: var(--color-primary);
     }
+}
+
+#Top-button{
+    position: absolute;
+    top: 0;
+    opacity: 0;
+    pointer-events: none;
 }
 
 .Back-top {
@@ -596,8 +764,6 @@ font-family: "Montserrat", sans-serif;
         transition: transform .3s ease;
     }
 
-    @media (max-width: 1440px) {}
-
     @media (max-width: 1200px) {
         padding: 1.5rem 1.25rem;
 
@@ -689,11 +855,24 @@ font-family: "Montserrat", sans-serif;
         }
     }
 
+    @media (max-width: 1024px) {
+
+        .Icon-l {
+            width: 1.5rem;
+            height: 1.5rem;
+        }
+    }
+
     @media (max-width: 768px) {
         padding: 3rem 2rem 3rem 1rem;
 
         .Button-xl-label {
             font-size: var(--typo-h3);
+        }
+
+        .Icon-l {
+            width: 2rem;
+            height: 2rem;
         }
     }
 
@@ -754,6 +933,7 @@ font-family: "Montserrat", sans-serif;
 .Page-short {
     width: fit-content;
     background-color: var(--color-primary);
+    padding-right: 7.5rem;
 
     display: flex;
     flex-flow: row nowrap;
@@ -780,6 +960,18 @@ font-family: "Montserrat", sans-serif;
         font-weight: 500;
     }
 
+    @media (max-width: 1440px) {
+        padding-right: 5rem;
+    }
+
+    @media (max-width: 1200px) {
+        padding-right: 2.5rem;
+    }
+
+    @media (max-width: 768px) {
+        padding-right: 1rem;
+    }
+
     @media (max-width: 480px) {
         gap: 1.5rem;
 
@@ -791,38 +983,6 @@ font-family: "Montserrat", sans-serif;
                 height: 1rem;
             }
         }
-    }
-}
-
-.Page-short--left {
-    padding-left: 7.5rem;
-
-    @media (max-width: 1440px) {
-        padding-left: 5rem;
-    }
-
-    @media (max-width: 1200px) {
-        padding-left: 2.5rem;
-    }
-
-    @media (max-width: 768px) {
-        padding-left: 1rem;
-    }
-}
-
-.Page-short--right {
-    padding-right: 7.5rem;
-
-    @media (max-width: 1440px) {
-        padding-right: 5rem;
-    }
-
-    @media (max-width: 1200px) {
-        padding-right: 2.5rem;
-    }
-
-    @media (max-width: 768px) {
-        padding-right: 1rem;
     }
 }
 
@@ -868,6 +1028,8 @@ font-family: "Montserrat", sans-serif;
     }
 
     .Card-a-info {
+        padding-right: 2rem;
+
         display: flex;
         flex-flow: column nowrap;
         justify-content: start;
@@ -926,6 +1088,7 @@ font-family: "Montserrat", sans-serif;
         }
 
         .Card-a-info {
+            padding: 1rem;
 
             .Card-a-list {
                 font-size: var(--typo-body);
@@ -1066,9 +1229,10 @@ font-family: "Montserrat", sans-serif;
     }
 }
 
+/* PROFES */
 .Card-c {
-    /* PROFES */
-    min-width: 256px;
+    min-width: 18rem;
+    max-width: 19rem;
 
     display: flex;
     flex-flow: column nowrap;
@@ -1078,13 +1242,10 @@ font-family: "Montserrat", sans-serif;
 
     .Card-c-media {
         width: 100%;
-        height: 24rem;
+        min-height: 24rem;
         background-color: black;
 
         position: relative;
-
-        overflow: hidden;
-        transition: transform .3s ease;
 
         .Card-c-img {
             width: 100%;
@@ -1092,20 +1253,21 @@ font-family: "Montserrat", sans-serif;
         }
 
         .Button-icon {
-            background-color: var(--color-secondary);
-
             position: absolute;
             bottom: 0;
             right: 0;
 
             .Icon-m {
-                fill: var(--color-primary);
+                transition: transform .3s ease;
             }
         }
-    }
 
-    .Card-c-media:hover .Card-c-img {
-        transform: scale(1.2);
+        .Button-icon:hover {
+
+            .Icon-m {
+                transform: rotate(45deg);
+            }
+        }
     }
 
     .Card-c-info {
@@ -1115,20 +1277,41 @@ font-family: "Montserrat", sans-serif;
         flex-flow: column nowrap;
         justify-content: start;
         align-items: start;
-        gap: 1rem;
+        gap: .5rem;
 
-        color: var(--color-secondary);
+        color: var(--color-primary);
         font-family: "Inter Tight", sans-serif;
 
         .Card-c-title {
-            font-size: var(--typo-h6);
+            font-size: var(--typo-h5);
             font-weight: 500;
 
         }
 
         .Card-c-major {
-            font-size: var(--typo-body);
+            font-size: var(--typo-h6);
             font-weight: 400;
+
+            line-height: 1.2;
+        }
+    }
+
+    @media (max-width: 768px) {
+        min-width: 14rem;
+
+        .Card-c-media {
+            min-height: 18rem;
+        }
+
+        .Card-c-info {
+
+            .Card-c-title {
+                font-size: var(--typo-h6);
+            }
+
+            .Card-c-major {
+                font-size: var(--typo-body);
+            }
         }
     }
 }
@@ -1371,92 +1554,8 @@ font-family: "Montserrat", sans-serif;
     }
 }
 
-.Preview-l--drop {
-    border-bottom: solid var(--color-primary) var(--border-width-1);
-    padding: 1.25rem 0rem;
-
-    .Preview-l-info {
-        gap: .5rem;
-    }
-}
-
-.Side-info {
-    width: 100%;
-    background-color: var(--color-alert);
-    padding: 5rem 2rem 2rem 0rem;
-
-    display: flex;
-    flex-flow: row nowrap;
-    justify-content: end;
-    align-items: start;
-
-    .Side-info-wrapper {
-        max-width: 600px;
-
-        display: grid;
-        grid-template-columns: repeat(2, 1fr);
-        gap: 2rem;
-
-        .Side-info-main {
-            display: flex;
-            flex-flow: column nowrap;
-            justify-content: space-between;
-            align-items: start;
-            gap: 1.5rem;
-
-            .Side-info-contact {
-                display: flex;
-                flex-flow: column nowrap;
-                justify-content: start;
-                align-items: start;
-                gap: 1rem;
-
-                color: var(--color-primary);
-                font-family: "Inter Tight", sans-serif;
-                font-size: var(--typo-body);
-                font-weight: 400;
-            }
-
-            .Side-info-nav {
-                display: flex;
-                flex-flow: column nowrap;
-                justify-content: space-between;
-                align-items: start;
-                gap: 1.25rem;
-            }
-        }
-
-        .Side-info-aux {
-            display: flex;
-            flex-flow: column nowrap;
-            justify-content: end;
-            align-items: start;
-            gap: 0rem;
-        }
-    }
-}
-
-.Side-info--half {
-    padding: 2rem 2rem 2rem 0rem;
-
-    .Side-info-wrapper {
-        max-width: 300px;
-
-        grid-template-columns: 1fr;
-        gap: none;
-
-        .Side-info-main {
-            justify-content: start;
-
-            .Side-info-title {
-                color: var(--color-primary);
-                font-family: "Montserrat", sans-serif;
-                font-size: var(--typo-subbody);
-                font-weight: 600;
-                text-transform: uppercase;
-            }
-        }
-    }
+.Svg-library{
+    display: none;
 }
 
 
@@ -1488,8 +1587,6 @@ font-family: "Montserrat", sans-serif;
             flex-flow: row nowrap;
             justify-content: center;
             align-items: center;
-
-            overflow: hidden;
 
             .Header-utility-wrapper {
                 width: 100%;
@@ -1736,7 +1833,6 @@ font-family: "Montserrat", sans-serif;
 
                     .Header-main-menu {
                         scroll-behavior: none;
-                        /* STOP MOBILE SCROLL, HOW?? */
 
                         .Header-menu {
 
@@ -1772,7 +1868,6 @@ font-family: "Montserrat", sans-serif;
 
     .Header-megamenu {
         width: 100%;
-        background-color: var(--color-bg);
 
         opacity: 0;
         pointer-events: none;
@@ -1783,7 +1878,7 @@ font-family: "Montserrat", sans-serif;
 
         .Megamenu-section {
             width: 100%;
-            min-height: 100vh;
+            min-height: 100%;
             background-color: var(--color-bg);
 
             opacity: 0;
@@ -1889,7 +1984,6 @@ font-family: "Montserrat", sans-serif;
                             align-items: stretch;
 
                             .Megamenu-promo-info {
-                                /* WHY DOES THE BODY MAX-WIDTH = WIDTH OF TITLE?? */
                                 min-width: 100%;
                                 padding: 2rem 2.5rem;
 
@@ -1939,8 +2033,8 @@ font-family: "Montserrat", sans-serif;
             .Megamenu-main{
 
                 .Megamenu-media {
-                background-color: var(--color-media-rose);
-            }
+                    background-color: var(--color-media-rose);
+                }
             }
 
         }
@@ -2010,28 +2104,51 @@ font-family: "Montserrat", sans-serif;
         }
 
         @media (max-width: 1200px) {
+            height: 100vh;
+            max-height: calc(100vh - 8rem);
             margin-top: 8rem;
+
+            overflow: hidden;
 
             position: absolute;
             top: 0;
-            z-index: 2;
+            z-index: 2;         
 
-            .Megamenu-section {
+            .Megamenu-section { 
+                min-height: 0;
+                height: 100%;
                 padding-top: 0rem;
-                overflow-y: scroll; /* PARA VER LOS LINKS SI SE VAN WRAPPEANDO, BIEN O MAL?? */
+
+                overflow: hidden;
 
                 .Button-icon {
                     display: block;
                 }
 
                 .Megamenu-main {
+                    min-height: 0;
+                    height: auto;
                     padding-top: 0rem;
+                    overflow-y: scroll;
+
+                    overflow-x: hidden;
+                    overflow-y: auto;
+                    overscroll-behavior: contain;
+
+                    gap: 2rem;
 
                     .Megamenu-content {
                         padding: 0rem 2.5rem;
                         gap: 2.25rem 1.25rem;
 
-                    }  
+                    }
+                    
+                    .Megamenu-media {
+
+                        .Megamenu-media-wrapper {
+                            padding: 0rem 2.5rem;
+                        }
+                    }
                 }
             }
         }
@@ -2053,6 +2170,27 @@ font-family: "Montserrat", sans-serif;
                             grid-column: span 2;
                         }
 
+                    }
+
+                    .Megamenu-media {
+                        min-height: 70vh;
+
+                        .Megamenu-media-wrapper {
+                            min-height: 70vh;
+                            padding: 0rem 1rem;
+
+                            .Megamenu-promo{
+                                grid-column: span 2;
+                            }
+
+                            .Megamenu-media-picture{
+                                min-height: 15rem;
+
+                                grid-column: span 2;
+
+                            }
+
+                        }
                     }
                 }
             }

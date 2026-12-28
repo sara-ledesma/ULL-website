@@ -355,6 +355,31 @@
         }
     }
 
+    @media (max-width: 1024px) {
+        grid-template-columns: .75fr 1.25fr;
+        gap: 2rem;
+
+        .Portfolio-projects {
+
+            .Projects-title {
+                padding-left: 1rem;
+            }
+
+            .Projects-wrapper {
+
+                .Projects-carroussel {
+
+                    .Card-a {
+
+                        .Card-a-info {
+                            padding-left: 1rem;
+                        }
+                    }
+                }
+            }
+        }
+    }
+
     @media (max-width: 768px) {
         margin-top: 4.5rem;
 
@@ -381,9 +406,7 @@
                 .Projects-nav {
 
                     .Page-short {
-                        padding-left: 1rem;
-
-                        flex-flow: row-reverse;
+                        padding-right: 1rem;
                     }
                 }
 

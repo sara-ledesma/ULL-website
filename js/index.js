@@ -20,25 +20,22 @@
     //barra horizontal que representa en tiempo real el estado del temporizador (si 7s = width: 100%; si 0s = width: 0%;) --> prioriza la circulación automática, y tamibén responde a la manual (completar + reset)
 
 
-let img = 0
+(()=>{
+    let img = 0
+    const projects = document.querySelector(`.Portfolio-projects`)
+    const carrousselImg = projects.querySelectorAll(`.Carroussel-img`)
+    const carrousselWrapper = projects.querySelector(`.Carroussel-wrapper`)
+    const pageNext = projects.querySelector(`.Page-btn--next`)
+    const pagePrev = projects.querySelector(`.Page-btn--prev`)
+    const pageSpanActual = projects.querySelector(`.Page-span--actual`)
+    const pageSpanTotal = projects.querySelector(`.Page-span--total`)
+    const statusBar = projects.querySelector(`.Status-bar`)
+    carrousselWrapper.style.width = `${100 * carrousselImg.length}%`
+    carrousselWrapper.style.gridTemplateColumns = `repeat(${carrousselImg.length}, 1fr)`
+    pageSpanTotal.innerHTML = carrousselImg.length
+    statusBar.classList.add(`isTransform`)
 
-const projects = document.querySelector(`.Portfolio-projects`)
-const carrousselImg = projects.querySelectorAll(`.Carroussel-img`)
-const carrousselWrapper = projects.querySelector(`.Carroussel-wrapper`)
-const pageNext = projects.querySelector(`.Page-btn--next`)
-const pagePrev = projects.querySelector(`.Page-btn--prev`)
-const pageSpanActual = projects.querySelector(`.Page-span--actual`)
-const pageSpanTotal = projects.querySelector(`.Page-span--total`)
-const statusBar = projects.querySelector(`.Status-bar`)
-
-console.log({projects,carrousselImg,carrousselWrapper,pageNext,pagePrev,pageSpanActual,pageSpanTotal,statusBar})
-
-carrousselWrapper.style.width = `${100 * carrousselImg.length}%`
-carrousselWrapper.style.gridTemplateColumns = `repeat(${carrousselImg.length}, 1fr)`
-pageSpanTotal.innerHTML = carrousselImg.length
-statusBar.classList.add(`isTransform`)
-
-const carrousselNext = ()=>{
+    const carrousselNext = ()=>{
     statusBar.classList.remove(`isTransform`)
     img++
  
@@ -50,9 +47,8 @@ const carrousselNext = ()=>{
     setTimeout(()=>{
         statusBar.classList.add(`isTransform`)
     }, 100)
-}
-
-const carrousselPrev = ()=>{
+    }
+    const carrousselPrev = ()=>{
     statusBar.classList.remove(`isTransform`)
     img--
  
@@ -64,18 +60,15 @@ const carrousselPrev = ()=>{
     setTimeout(()=>{
         statusBar.classList.add(`isTransform`)
     }, 0)
-}
+    }
+    pageNext.addEventListener(`click`, carrousselNext)
+    pagePrev.addEventListener(`click`, carrousselPrev)
 
-pageNext.addEventListener(`click`, carrousselNext)
-pagePrev.addEventListener(`click`, carrousselPrev)
-
-
-let intervalo = setInterval(carrousselNext, 7000)
-
-projects.addEventListener(`mouseover`, ()=>{
+    let intervalo = setInterval(carrousselNext, 7000)
+    projects.addEventListener(`mouseover`, ()=>{
     clearInterval(intervalo)
-})
-
-projects.addEventListener(`mouseout`, ()=>{
+    })
+    projects.addEventListener(`mouseout`, ()=>{
     intervalo = setInterval(carrousselNext, 7000)
-})
+    })
+})();

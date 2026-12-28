@@ -105,7 +105,7 @@
     //TODOS .Megamenu-section le REMOVE isVisible
     //.Megamenu-section con MISMO INDEX le ADD isVisible
 
-
+//handler: backMegamenu
 /* backs.forEach((_,i)=>{
     backs[i].addEventListener(`click`, ()=>{
         
@@ -133,16 +133,13 @@
     const backs = header.querySelectorAll(`.Header--back`)
     
     const quitarActivos = ()=>{
-
-    links.forEach((_,i)=>{
-        links[i].classList.remove(`isActive`)
-    })
-
-    sections.forEach((_,i)=>{
-        sections[i].classList.remove(`isVisible`)
-    })
-    }
-    
+        links.forEach((_,i)=>{
+            links[i].classList.remove(`isActive`)
+        })
+        sections.forEach((_,i)=>{
+            sections[i].classList.remove(`isVisible`)
+        })
+    }  
     const abrirMegamenu = ((_,i)=>{
         links[i].addEventListener(`click`, ()=>{
             quitarActivos()
@@ -152,7 +149,6 @@
             sections[i].classList.add(`isVisible`)
         })
     })
-    
     const cerrarMegamenu = ()=>{
         quitarActivos()
         linksMenu.classList.remove(`isOpen`)
@@ -160,17 +156,21 @@
         megamenu.classList.remove(`isOpen`)
         hambur.classList.add(`isActive`)
     }
-    
     const shrinkMegamenu = ()=>{
         linksMenu.classList.add(`isOpen`)
         links.forEach( abrirMegamenu )
         cross.classList.add(`isActive`) 
         hambur.classList.remove(`isActive`)
     }
+    const backMegamenu = ((_,i)=>{
+        backs[i].addEventListener(`click`, ()=>{
+            quitarActivos()
+            megamenu.classList.remove(`isOpen`)
+        })
+    })
     
     links.forEach( abrirMegamenu )
     cross.addEventListener(`click`, cerrarMegamenu)
     hambur.addEventListener(`click`, shrinkMegamenu)
-    backs.forEach((_,i)=>{
-        backs[i].addEventListener(`click`, quitarActivos)})
+    backs.forEach(backMegamenu)
 })();
