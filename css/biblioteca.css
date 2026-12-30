@@ -472,8 +472,15 @@ font-family: "Montserrat", sans-serif;
     .Link-m-label {
         color: var(--color-primary);
         font-family: "Inter Tight", sans-serif;
-        font-size: var(--typo-body);
+        font-size: var(--typo-h6);
         line-height: 1.2;
+    }
+
+    @media (max-width: 1440px) {
+
+        .Link-m-label {
+            font-size: var(--typo-body);
+        }
     }
 }
 
@@ -493,7 +500,14 @@ font-family: "Montserrat", sans-serif;
     .Link-l-label {
         color: var(--color-secondary);
         font-family: "Inter Tight", sans-serif;
-        font-size: var(--typo-h6);
+        font-size: var(--typo-h5);
+    }
+
+    @media (max-width: 1440px) {
+
+        .Link-l-label {
+            font-size: var(--typo-h6);
+        }
     }
 }
 
@@ -507,13 +521,25 @@ font-family: "Montserrat", sans-serif;
     width: 100%;
     padding: 2rem 7.5rem;
 
-    .Navigation-label{
-        color: var(--color-primary);
-        font-family: "Montserrat", sans-serif;
-        font-size: var(--typo-body);
-        font-weight: 700;
+    display: flex;
+    flex-flow: row wrap;
+    justify-content: start;
+    align-items: start;
 
-        text-transform: uppercase;
+    .Navigation-link{
+
+        .Navigation-label{
+            color: var(--color-primary);
+            font-family: "Montserrat", sans-serif;
+            font-size: var(--typo-body);
+            font-weight: 700;
+
+            text-transform: uppercase;
+        }
+
+        .Navigation-label:hover{
+            text-decoration: underline 2px;
+        }
     }
 
     @media (max-width: 1440px) {
@@ -624,7 +650,7 @@ font-family: "Montserrat", sans-serif;
     .Button-m-label {
         color: var(--color-secondary);
         font-family: "Montserrat", sans-serif;
-        font-size: var(--typo-body);
+        font-size: var(--typo-h6);
         font-weight: 600;
     }
 
@@ -632,6 +658,13 @@ font-family: "Montserrat", sans-serif;
         fill: var(--color-secondary);
 
         transition: transform .3s ease;
+    }
+
+    @media (max-width: 1440px) {
+
+        .Button-m-label {
+            font-size: var(--typo-body);
+        }
     }
 
     @media (max-width: 480px) {
@@ -834,7 +867,7 @@ font-family: "Montserrat", sans-serif;
     .Button-xl-label {
         color: var(--color-primary);
         font-family: "Special Gothic Expanded One", sans-serif;
-        font-size: var(--typo-h3);
+        font-size: var(--typo-h2);
     }
 
     .Icon-l {
@@ -845,6 +878,10 @@ font-family: "Montserrat", sans-serif;
 
     @media (max-width: 1440px) {
         padding: 3rem 2rem 3rem 5rem;
+
+        .Button-xl-label {
+            font-size: var(--typo-h3);
+        }
     }
 
     @media (max-width: 1200px) {
@@ -1010,12 +1047,11 @@ font-family: "Montserrat", sans-serif;
 
     .Card-a-media {
         width: 100%;
-        background-color: black;
 
         position: relative;
 
-        .Card-a-img {
-            min-height: 24rem;
+        .Card-a-pic{
+            width: 100%;
         }
 
         .Button-m {
@@ -1046,7 +1082,7 @@ font-family: "Montserrat", sans-serif;
             gap: .625rem 1.5rem;
 
             font-family: "Montserrat", sans-serif;
-            font-size: var(--typo-body);
+            font-size: var(--typo-h6);
             font-weight: 600;
             text-transform: uppercase;
 
@@ -1054,20 +1090,27 @@ font-family: "Montserrat", sans-serif;
 
         .Card-a-title {
             font-family: "Inter Tight", sans-serif;
-            font-size: var(--typo-h5);
+            font-size: var(--typo-h4);
             font-weight: 400;
             line-height: 1.2;
         }
     }
 
-    @media (max-width: 1200px) {
+    @media (max-width: 1440px) {
 
-        .Card-a-media {
+        .Card-a-info {
 
-            .Card-a-img {
-                min-height: 18rem;
+            .Card-a-list {
+                font-size: var(--typo-body);
+            }
+
+            .Card-a-title {
+                font-size: var(--typo-h5);
             }
         }
+    }
+
+    @media (max-width: 1200px) {
 
         .Card-a-info {
 
@@ -1082,10 +1125,6 @@ font-family: "Montserrat", sans-serif;
     }
 
     @media (max-width: 768px) {
-
-        .Card-a-media {
-            min-height: 24rem;
-        }
 
         .Card-a-info {
             padding: 1rem;
@@ -1103,7 +1142,7 @@ font-family: "Montserrat", sans-serif;
 
 .Card-b {
     min-width: 23rem;
-    max-width: 24rem;
+    max-width: 23rem;
 
     display: flex;
     flex-flow: column nowrap;
@@ -1115,15 +1154,10 @@ font-family: "Montserrat", sans-serif;
 
     .Card-b-media {
         min-width: 100%;
-        min-height: 16rem;
-        background-color: black;
 
         position: relative;
 
-        overflow: hidden;
-        transition: transform .3s ease;
-
-        .Card-b-img {
+        .Card-b-pic {
             min-width: 100%;
             min-height: 100%;
         }
@@ -1159,25 +1193,36 @@ font-family: "Montserrat", sans-serif;
         font-family: "Inter Tight", sans-serif;
 
         .Card-b-date {
-            font-size: var(--typo-h6);
+            font-size: var(--typo-h5);
             font-weight: 500;
 
         }
 
         .Card-b-title {
-            font-size: var(--typo-h5);
+            font-size: var(--typo-h4);
             font-weight: 400;
             line-height: 1.2;
+        }
+    }
+
+    @media (max-width: 1440px) {
+
+        .Card-b-info {
+
+            .Card-b-date {
+                font-size: var(--typo-h6);
+
+            }
+
+            .Card-b-title {
+                font-size: var(--typo-h5);
+            }
         }
     }
 
     @media (max-width: 768px) {
 
         min-width: 18rem;
-
-        .Card-b-media {
-            min-height: 13rem;
-        }
 
         .Card-b-info {
 
@@ -1194,13 +1239,6 @@ font-family: "Montserrat", sans-serif;
 
 .Card-b:hover {
     background-color: var(--color-accent);
-
-    .Card-b-media {
-
-        .Card-b-img {
-            transform: scale(1.2);
-        }
-    }
 }
 
 
@@ -1223,8 +1261,18 @@ font-family: "Montserrat", sans-serif;
             align-items: start;
             gap: .625rem 1rem;
 
-            font-size: var(--typo-body);
+            font-size: var(--typo-h6);
             font-weight: 500;
+        }
+    }
+
+    @media (max-width: 1440px) {
+
+        .Card-b-info {
+
+            .Card-b-list {
+                font-size: var(--typo-body);
+            }
         }
     }
 }
@@ -1242,7 +1290,6 @@ font-family: "Montserrat", sans-serif;
 
     .Card-c-media {
         width: 100%;
-        min-height: 24rem;
         background-color: black;
 
         position: relative;
@@ -1283,25 +1330,35 @@ font-family: "Montserrat", sans-serif;
         font-family: "Inter Tight", sans-serif;
 
         .Card-c-title {
-            font-size: var(--typo-h5);
+            font-size: var(--typo-h4);
             font-weight: 500;
 
         }
 
         .Card-c-major {
-            font-size: var(--typo-h6);
+            font-size: var(--typo-h5);
             font-weight: 400;
 
             line-height: 1.2;
         }
     }
 
+    @media (max-width: 1440px) {
+
+        .Card-c-info {
+
+            .Card-c-title {
+                font-size: var(--typo-h5);
+            }
+
+            .Card-c-major {
+                font-size: var(--typo-h6);
+            }
+        }
+    }
+
     @media (max-width: 768px) {
         min-width: 14rem;
-
-        .Card-c-media {
-            min-height: 18rem;
-        }
 
         .Card-c-info {
 
@@ -1320,16 +1377,16 @@ font-family: "Montserrat", sans-serif;
     width: 100%;
 
     .Promo-article {
-        min-width: 100%;
+        width: 100%;
         background-color: var(--color-media-gum);
 
         display: flex;
         flex-flow: row nowrap;
         justify-content: space-between;
-        align-items: center;
+        align-items: end;
 
         .Promo-wrapper {
-            width: 70%;
+            width: 60%;
             min-height: 100%;
             padding: 2.5rem 7.5rem 0rem;
 
@@ -1350,14 +1407,22 @@ font-family: "Montserrat", sans-serif;
             .Promo-title {
                 color: var(--color-media-canary);
                 font-family: "Special Gothic Expanded One", sans-serif;
-                font-size: var(--typo-h1);
+                font-size: var(--typo-subhero);
             }
 
             .Promo-body {
                 color: var(--color-media-canary);
                 font-family: "Inter Tight", sans-serif;
-                font-size: var(--typo-h5);
+                font-size: var(--typo-h4);
                 font-weight: 400;
+            }
+        }
+
+        .Promo-media{
+            width: 40%;
+
+            .Promo-img{
+                min-height: 100%;
             }
         }
     }
@@ -1368,6 +1433,14 @@ font-family: "Montserrat", sans-serif;
 
             .Promo-wrapper {
                 padding: 2.5rem 5rem 0rem;
+
+                .Promo-title {
+                    font-size: var(--typo-h1);
+                }
+
+                .Promo-body {
+                    font-size: var(--typo-h5);
+                }
             }
         }
     }
@@ -1377,6 +1450,7 @@ font-family: "Montserrat", sans-serif;
         .Promo-article {
 
             .Promo-wrapper {
+                width: 60%;
                 padding: 2rem 2.5rem 0rem;
 
                 .Promo-title {
@@ -1386,6 +1460,10 @@ font-family: "Montserrat", sans-serif;
                 .Promo-body {
                     font-size: var(--typo-h6);
                 }
+            }
+
+            .Promo-media{
+                width: 40%;
             }
         }
     }
@@ -1397,13 +1475,19 @@ font-family: "Montserrat", sans-serif;
 
             .Promo-wrapper {
                 width: 100%;
+                height: 16rem;
                 padding: 2.5rem 1rem 0rem;
+
+                justify-content: start;
                 gap: 1.5rem;
 
+                z-index: 1;
             }
 
-            .Promo-media {
-                min-height: 20rem;
+            .Promo-media{
+                width: 60%;
+
+                z-index: 0;
             }
         }
     }
@@ -1414,6 +1498,7 @@ font-family: "Montserrat", sans-serif;
 
             .Promo-wrapper {
                 width: 100%;
+                height: auto;
                 padding: 1.5rem 1rem 0rem;
                 gap: 1.5rem;
 
@@ -1426,8 +1511,8 @@ font-family: "Montserrat", sans-serif;
                 }
             }
 
-            .Promo-media {
-                min-height: 15rem;
+            .Promo-media{
+                width: 100%;
             }
         }
     }
@@ -1494,12 +1579,12 @@ font-family: "Montserrat", sans-serif;
         font-family: "Inter Tight", sans-serif;
 
         .Preview-l-sub {
-            font-size: var(--typo-body);
+            font-size: var(--typo-h6);
             font-weight: 500;
         }
 
         .Preview-l-title {
-            font-size: var(--typo-h5);
+            font-size: var(--typo-h4);
             font-weight: 400;
             line-height: 1.2;
         }
@@ -1511,6 +1596,17 @@ font-family: "Montserrat", sans-serif;
 
     @media (max-width: 1440px) {
         padding: 2rem 2rem 2rem 5rem;
+
+        .Preview-l-info {
+
+            .Preview-l-sub {
+                font-size: var(--typo-body);
+            }
+
+            .Preview-l-title {
+                font-size: var(--typo-h5);
+            }
+        }
     }
 
     @media (max-width: 1200px) {
@@ -1639,6 +1735,17 @@ font-family: "Montserrat", sans-serif;
                         gap: 1.2rem;
 
                         .Header-menu-link.isActive {
+
+                            .Button-m--menu {
+                                background-color: var(--color-alert);
+
+                                .Button-m-label {
+                                    color: var(--color-primary);
+                                }
+                            }
+                        }
+
+                        .Link--studies.isActive {
 
                             .Button-m--menu {
                                 background-color: var(--color-alert);
@@ -1940,7 +2047,7 @@ font-family: "Montserrat", sans-serif;
                         .Megamenu-column-title {
                             color: var(--color-primary);
                             font-family: "Montserrat", sans-serif;
-                            font-size: var(--typo-body);
+                            font-size: var(--typo-h6);
                             font-weight: 700;
                         }
 
@@ -1956,7 +2063,6 @@ font-family: "Montserrat", sans-serif;
 
                 .Megamenu-media {
                     width: 100%;
-                    min-height: 40vh;
                     background-color: var(--color-tertiary);
 
                     display: flex;
@@ -1966,7 +2072,7 @@ font-family: "Montserrat", sans-serif;
 
                     .Megamenu-media-wrapper {
                         width: 100%;
-                        min-height: 40vh;
+                        min-height: 100%;
                         padding: 0rem 7.5rem;
 
                         display: grid;
@@ -1998,13 +2104,13 @@ font-family: "Montserrat", sans-serif;
                                 .Megamenu-promo-title {
                                     width: 100%;
                                     font-family: "Special Gothic Expanded One", sans-serif;
-                                    font-size: var(--typo-h3);
+                                    font-size: var(--typo-h2);
                                 }
 
                                 .Megamenu-promo-body {
                                     min-width: 100%;
                                     font-family: "Inter Tight", sans-serif;
-                                    font-size: var(--typo-body);
+                                    font-size: var(--typo-h6);
                                     line-height: 1.2;
                                 }
 
@@ -2013,8 +2119,15 @@ font-family: "Montserrat", sans-serif;
 
                         .Megamenu-media-picture{
                             width: 100%;
-                            min-height: 100%;
-                            background-color: black;
+
+                            display: flex;
+                            flex-flow: row nowrap;
+                            justify-content: center;
+                            align-items: end;
+
+                            .Megamenu-media-img{
+                                width: 85%;
+                            }
                         }
 
                     }
@@ -2034,6 +2147,10 @@ font-family: "Montserrat", sans-serif;
 
                 .Megamenu-media {
                     background-color: var(--color-media-rose);
+
+                    .Megamenu-media-wrapper{
+                        background-color: var(--color-media-rose);
+                    }
                 }
             }
 
@@ -2045,9 +2162,18 @@ font-family: "Montserrat", sans-serif;
 
                 .Megamenu-media {
                     background-color: var(--color-media-lime);
+
+                    .Megamenu-media-wrapper{
+                        background-color: var(--color-media-lime);
+                    }
                 }
             }
 
+        }
+
+        .Megamenu--studies.isVisible{
+            opacity: 1;
+            pointer-events: auto;
         }
 
         .Megamenu--research {
@@ -2056,6 +2182,10 @@ font-family: "Montserrat", sans-serif;
 
                 .Megamenu-media {
                     background-color: var(--color-media-tangerine);
+
+                    .Megamenu-media-wrapper{
+                        background-color: var(--color-media-tangerine);
+                    }
                 }
             }
 
@@ -2067,6 +2197,10 @@ font-family: "Montserrat", sans-serif;
 
                 .Megamenu-media {
                     background-color: var(--color-media-canary);
+
+                    .Megamenu-media-wrapper{
+                        background-color: var(--color-media-canary);
+                    }
                 }
             }
 
@@ -2078,6 +2212,10 @@ font-family: "Montserrat", sans-serif;
 
                 .Megamenu-media {
                     background-color: var(--color-media-skyblue);
+
+                    .Megamenu-media-wrapper{
+                        background-color: var(--color-media-skyblue);
+                    }
                 }
             }
 
@@ -2091,12 +2229,35 @@ font-family: "Montserrat", sans-serif;
 
                     .Megamenu-content {
                         padding: 0rem 5rem;
+
+                        .Megamenu-column {
+
+                            .Megamenu-column-title {
+                                font-size: var(--typo-body);
+                            }
+                        }
                     }
 
                     .Megamenu-media {
 
                         .Megamenu-media-wrapper {
                             padding: 0rem 5rem;
+
+                            .Megamenu-promo{
+
+                                .Megamenu-promo-info{
+
+                                    .Megamenu-promo-title {
+                                        font-size: var(--typo-h3);
+                                    }
+
+                                    .Megamenu-promo-body {
+                                        font-size: var(--typo-body);
+                                    }
+
+                                }
+
+                            }
                         }
                     }
                 }
@@ -2144,9 +2305,18 @@ font-family: "Montserrat", sans-serif;
                     }
                     
                     .Megamenu-media {
+                        min-height: 40vh;
 
                         .Megamenu-media-wrapper {
                             padding: 0rem 2.5rem;
+                            gap: 1.5rem;
+
+                            .Megamenu-media-picture{
+                                
+                                .Megamenu-media-img{
+                                    width: 95%;
+                                }
+                            }
                         }
                     }
                 }
@@ -2173,20 +2343,26 @@ font-family: "Montserrat", sans-serif;
                     }
 
                     .Megamenu-media {
-                        min-height: 70vh;
+                        min-height: auto;
 
                         .Megamenu-media-wrapper {
-                            min-height: 70vh;
                             padding: 0rem 1rem;
 
                             .Megamenu-promo{
                                 grid-column: span 2;
+
+                                .Megamenu-promo-info{
+                                    padding: 1.5rem 1.5rem;
+                                }
                             }
 
                             .Megamenu-media-picture{
-                                min-height: 15rem;
 
                                 grid-column: span 2;
+
+                                .Megamenu-media-img{
+                                    width: 80%;
+                                }
 
                             }
 
@@ -2208,6 +2384,28 @@ font-family: "Montserrat", sans-serif;
                             grid-column: span 4;
                         }
 
+                    }
+
+                    .Megamenu-media {
+                        min-height: 60vh;
+
+                        .Megamenu-media-wrapper {
+
+                            .Megamenu-promo{
+                                z-index: 1;
+                            }
+
+                            .Megamenu-media-picture{
+
+                                z-index: 0;
+
+                                .Megamenu-media-img{
+                                    width: 95%;
+                                }
+
+                            }
+
+                        }
                     }
                 }
             }
@@ -2331,7 +2529,7 @@ font-family: "Montserrat", sans-serif;
 
                 .Footer-column-title {
                     font-family: "Montserrat", sans-serif;
-                    font-size: var(--typo-body);
+                    font-size: var(--typo-h6);
                     font-weight: 600;
                 }
 
@@ -2389,6 +2587,13 @@ font-family: "Montserrat", sans-serif;
 
             .Footer-main-wrapper {
                 padding: 4.5rem 5rem 3.5rem;
+
+                .Footer-main-column {
+
+                    .Footer-column-title {
+                        font-size: var(--typo-body);
+                    }
+                }
             }
         }
 

@@ -8,7 +8,7 @@
     <meta name="description"
         content="Portal Web institucional de la Universidad de La Laguna, centro público de educación superior e investigación en Canarias con más de 200 años de historia.">
     <title>Inicio | ULL</title>
-    <link rel="icon" type="image/png" href="assets/marca/favicon.png">
+    <link rel="icon" type="image/webp" href="assets/marca/favicon.webp">
     <!-- Primary Meta Tags -->
     <meta name="title" content="Universidad de La Laguna"/>
     <!-- Open Graph / Meta -->
@@ -72,7 +72,7 @@
                     <li class="Header-main-logo">
                         <h1 class="Header-main-h1">
                             <a class="Logo-m" title="Universidad de La Laguna" aria-label="Volver a la página de Inicio" href="index.html">
-                                <img class="Logo-media" src="assets/marca/logo-blanco.png" alt="Logo ULL. Universidad de La Laguna">
+                                <picture class="Logo-media"><img class="Logo-img" src="assets/marca/logo-blanco.webp" alt="Logo ULL. Universidad de La Laguna"></picture>
                             </a>
                         </h1>
                     </li>
@@ -86,7 +86,7 @@
                                     </svg>
                                 </a>
                             </li>
-                            <li class="Header-menu-link">
+                            <li class="Header-menu-link Link--studies">
                                 <a class="Button-m Button-m--menu" title="Oferta educativa y procesos de acceso" href="#">
                                     <p class="Button-m-label">Estudios</p>
                                     <svg class="Icon-l">
@@ -335,9 +335,7 @@
                                 </a>
                             </article>
                             <picture class="Megamenu-media-picture">
-                                <!-- SOURCE => solo en el header (3 tamaños para optimizar visión en pantallas (zoom)) -->
-                                <source media="(min-width: 1200px) and (device-pixel-ratio:2)" srcset="assets/">
-                                <img class="Megamenu-media-img" src="" alt="" loading="lazy">
+                                <img class="Megamenu-media-img" src="assets/art/megamenu-uni.webp" alt="Ilustración gráfica en azul brillante y rosa palo de la entrada de la Facultad de Filosofía, con su letrero en la parte superior, un arco metálico, con puertas dobles y barandillas." loading="lazy">
                             </picture>
                         </div>
                     </div>
@@ -522,9 +520,9 @@
                                     </svg>
                                 </a>
                             </article>
-                            <div class="Megamenu-media-picture">
-                                <img class="Megamenu-media-img" src="" alt="" loading="lazy">
-                            </div>
+                            <picture class="Megamenu-media-picture">
+                                <img class="Megamenu-media-img" src="assets/art/megamenu-study.webp" alt="Ilustración en gris oscuro y verde lima de un edificio universitario moderno de fachada circular, con una escalinata amplia de acceso y pequeñas palmeras a los lados." loading="lazy">
+                            </picture>
                         </div>
                     </div>
                 </div>
@@ -693,9 +691,9 @@
                                     </svg>
                                 </a>
                             </article>
-                            <div class="Megamenu-media-picture">
-                                <img class="Megamenu-media-img" src="" alt="" loading="lazy">
-                            </div>
+                            <picture class="Megamenu-media-picture">
+                                <img class="Megamenu-media-img" src="assets/art/megamenu-research.webp" alt="Ilustración en duocolor de amarillo pálido y naranja de la fachada de las facultades de Física y Matemáticas, con hileras de ventanas y varias palmeras altas en primer plano." loading="lazy">
+                            </picture>
                         </div>
                     </div>
                 </div>
@@ -869,9 +867,9 @@
                                     </svg>
                                 </a>
                             </article>
-                            <div class="Megamenu-media-picture">
-                                <img class="Megamenu-media-img" src="" alt="" loading="lazy">
-                            </div>
+                            <picture class="Megamenu-media-picture">
+                                <img class="Megamenu-media-img" src="assets/art/megamenu-inter.webp" alt="Ilustración en dos tonos, marrón rojizo y amarillo, de la fachada simétrica de un edificio universitario con un volumen cilíndrico central, pilares y ventanas rectangulares." loading="lazy">
+                            </picture>
                         </div>
                     </div>
                 </div>
@@ -1045,9 +1043,9 @@
                                     </svg>
                                 </a>
                             </article>
-                            <div class="Megamenu-media-picture">
-                                <img class="Megamenu-media-img" src="" alt="" loading="lazy">
-                            </div>
+                            <picture class="Megamenu-media-picture">
+                                <img class="Megamenu-media-img" src="assets/art/megamenu-life.webp" alt="Ilustración gráfica en azul y azul muy claro de la fachada principal y la escalinata de un edificio histórico con tres arcos de entrada y una torre central." loading="lazy">
+                            </picture>
                         </div>
                     </div>
                 </div>
@@ -1093,9 +1091,11 @@
                         </svg>
                     </a>
                 </div>
-                <div class="Hero-article-media">
-                    <img class="Hero-article-img" src="assets/media/dia-corazon.jpg" alt="">
-                </div>
+                <picture class="Hero-article-media">
+                    <source media="(min-width: 1200px)" srcset="assets/media/dia-corazon1440.webp">
+                    <source media="(min-width: 768px)" srcset="assets/media/dia-corazon1200.webp">
+                    <img class="Hero-article-img" src="assets/media/dia-corazon768.webp" alt="Grupo de cinco personas, sonriendo y posando de pie al aire libre en una plaza con vegetación al fondo. Destaca una persona con sombrero beige y otra con vestido largo rosa estampado.">
+                </picture>
             </article>
         </div>
 
@@ -1218,7 +1218,7 @@
                         <div class="Carroussel-wrapper">
                             <article class="Card-a Carroussel-img">
                                 <div class="Card-a-media">
-                                    <img class="Card-a-img" src="" alt="" loading="lazy">
+                                    <picture class="Card-a-pic"><img class="Card-a-img" src="assets/media/proyecto-regional.webp" alt="Primer plano de las manos de una persona sosteniendo una pequeña planta verde con raíces expuestas, lista para trasplantar sobre una jardinera negra con tierra, hojas verdes y tomates cherry." loading="lazy"></picture>
                                     <a class="Button-m" href="#">
                                         <p class="Button-m-label">Leer el trabajo completo</p>
                                         <svg class="Icon-m">
@@ -1237,7 +1237,7 @@
                             </article>
                             <article class="Card-a Carroussel-img">
                                 <div class="Card-a-media">
-                                    <img class="Card-a-img" src="" alt="" loading="lazy">
+                                    <picture class="Card-a-pic"><img class="Card-a-img" src="assets/media/proyecto-informatica.webp" alt="Plano medio de una persona con camisa de cuadros y delantal ocre reciclando botellas de plástico vacías. Sostiene una botella mientras introduce el brazo en un contenedor verde junto a otro amarillo." loading="lazy"></picture>
                                     <a class="Button-m" href="#">
                                         <p class="Button-m-label">Leer el trabajo completo</p>
                                         <svg class="Icon-m">
@@ -1256,7 +1256,7 @@
                             </article>
                             <article class="Card-a Carroussel-img">
                                 <div class="Card-a-media">
-                                    <img class="Card-a-img" src="" alt="" loading="lazy">
+                                    <picture class="Card-a-pic"><img class="Card-a-img" src="assets/media/proyecto-conservacion.webp" alt="Mosaico bizantino dorado en una pared. En el centro aparece la Virgen María con el Niño Jesús en brazos, flanqueada por dos figuras reales con coronas, túnicas ornamentadas e inscripciones griegas antiguas." loading="lazy"></picture>
                                     <a class="Button-m" href="#">
                                         <p class="Button-m-label">Leer el trabajo completo</p>
                                         <svg class="Icon-m">
@@ -1275,7 +1275,7 @@
                             </article>
                             <article class="Card-a Carroussel-img">
                                 <div class="Card-a-media">
-                                    <img class="Card-a-img" src="" alt="" loading="lazy">
+                                    <picture class="Card-a-pic"><img class="Card-a-img" src="assets/media/proyecto-nutricion.webp" alt="Vista cenital de alimentos saludables variados: cuencos con garbanzos, lentejas, almendras y semillas, rodeados de tomates cherry, brócoli, aguacate, manzanas verdes, berenjena, avena y hierbas frescas." loading="lazy"></picture>
                                     <a class="Button-m" href="#">
                                         <p class="Button-m-label">Leer el trabajo completo</p>
                                         <svg class="Icon-m">
@@ -1294,7 +1294,7 @@
                             </article>
                             <article class="Card-a Carroussel-img">
                                 <div class="Card-a-media">
-                                    <img class="Card-a-img" src="" alt="" loading="lazy">
+                                    <picture class="Card-a-pic"><img class="Card-a-img" src="assets/media/proyecto-logopedia.webp" alt="Primer plano de las manos de un cuidador o profesional sanitario con bata clara sujetando con delicadeza las manos de una persona anciana que se apoya en un bastón oscuro." loading="lazy"></picture>
                                     <a class="Button-m" href="#">
                                         <p class="Button-m-label">Leer el trabajo completo</p>
                                         <svg class="Icon-m">
@@ -1333,9 +1333,9 @@
                         </svg>
                     </a>
                 </div>
-                <div class="Promo-media">
-                    <img src="" alt="" class="Promo-media-img" loading="lazy">
-                </div>
+                <picture class="Promo-media">
+                    <img src="assets/art/escuela-tecnología.webp" alt="Ilustración gráfica en dos tonos, rojo y amarillo, que muestra en perspectiva contrapicada la fachada moderna de un edificio con grandes ventanales y una estructura vertical en el lado derecho." class="Promo-media-img" loading="lazy">
+                </picture>
             </article>
             </div>
             </div>
@@ -1343,9 +1343,11 @@
 
 
         <section class="Mission">
-            <div class="Mission-media">
-                <img class="Mission-media-img" src="assets/media/dia-agricultura.jpg" alt="" loading="lazy">
-            </div>
+            <picture class="Mission-media">
+                <source media="(min-width: 768px)" srcset="assets/media/dia-agricultura480.webp">
+                <source media="(min-width: 480px)" srcset="assets/media/dia-agricultura400.webp">
+                <img class="Mission-media-img" src="assets/media/dia-agricultura000.webp" alt="Tres personas, posando sonrientes en un jardín rodeado de árboles y cactus. Una viste con camiseta gris, otra en el centro, con blusa estampada beige y negra, y la de la derecha, con blusa roja." loading="lazy">
+            </picture>
             <div class="Mission-info">
                 <h3 class="Mission-title">Desde ocho pequeñas islas, respondemos preguntas enormes</h3>
                 <ul class="Mission-stats">
@@ -1386,7 +1388,7 @@
                 <div class="Agenda-galery">
                     <article class="Card-b">
                         <div class="Card-b-media">
-                            <img class="Card-b-img" src="" alt="" loading="lazy">
+                            <picture class="Card-b-pic"><img class="Card-b-img" src="assets/media/living-lab.webp" alt="Un hombre con gafas habla frente a un atril transparente con el logo de la Universidad de La Laguna y banderas detrás. A su lado, una mujer de cabello rizado lo escucha con los brazos cruzados." loading="lazy"></picture>
                             <a class="Button-icon" title="Acceder al artículo completo" aria-label="Acceder al artículo completo" href="#">
                                 <svg class="Icon-m">
                                     <use href="#arrow-up-right"></use>
@@ -1400,7 +1402,7 @@
                     </article>
                     <article class="Card-b">
                         <div class="Card-b-media">
-                            <img class="Card-b-img" src="" alt="" loading="lazy">
+                            <picture class="Card-b-pic"><img class="Card-b-img" src="assets/media/sahara-libro.webp" alt="Pila de libros titulados 'Sahara Occidental 1975' sobre una mesa azul, con una imagen histórica de soldados en la portada. A la izquierda hay bolsas de papel kraft y a la derecha un datáfono." loading="lazy"></picture>
                             <a class="Button-icon" title="Acceder al artículo completo" aria-label="Acceder al artículo completo" href="#">
                                 <svg class="Icon-m">
                                     <use href="#arrow-up-right"></use>
@@ -1415,7 +1417,7 @@
                     </article>
                     <article class="Card-b">
                         <div class="Card-b-media">
-                            <img class="Card-b-img" src="" alt="" loading="lazy">
+                            <picture class="Card-b-pic"><img class="Card-b-img" src="assets/media/jornada-sexualidad.webp" alt="Tres mujeres con micrófonos conversando en un escenario durante una mesa redonda. Una modera sentada en una silla y las otras dos participan desde un sofá frente a una pantalla de proyección." loading="lazy"></picture>
                             <a class="Button-icon" title="Acceder al artículo completo" aria-label="Acceder al artículo completo" href="#">
                                 <svg class="Icon-m">
                                     <use href="#arrow-up-right"></use>
@@ -1429,7 +1431,7 @@
                     </article>
                     <article class="Card-b">
                         <div class="Card-b-media">
-                            <img class="Card-b-img" src="" alt="" loading="lazy">
+                            <picture class="Card-b-pic"><img class="Card-b-img" src="assets/media/petite-lorena.webp" alt="Mujer con labios rojos, pañuelo estampado en la cabeza y blusa roja satinada sosteniendo una bandeja de dulces típicos. Mira hacia un lado dentro de una tienda o cafetería con estanterías de fondo." loading="lazy"></picture>
                             <a class="Button-icon" title="Acceder al artículo completo" aria-label="Acceder al artículo completo" href="#">
                                 <svg class="Icon-m">
                                     <use href="#arrow-up-right"></use>
@@ -1443,7 +1445,7 @@
                     </article>
                     <article class="Card-b">
                         <div class="Card-b-media">
-                            <img class="Card-b-img" src="" alt="" loading="lazy">
+                            <picture class="Card-b-pic"><img class="Card-b-img" src="assets/media/hierro-conferencia.webp" alt="Mujer de cabello oscuro y gafas hablando ante un micrófono en un atril. Viste chaqueta roja sobre camiseta blanca, con fondo negro y las banderas de Canarias y España detrás de ella." loading="lazy"></picture>
                             <a class="Button-icon" title="Acceder al artículo completo" aria-label="Acceder al artículo completo" href="#">
                                 <svg class="Icon-m">
                                     <use href="#arrow-up-right"></use>
@@ -1458,7 +1460,7 @@
                     </article>
                     <article class="Card-b">
                         <div class="Card-b-media">
-                            <img class="Card-b-img" src="" alt="" loading="lazy">
+                            <picture class="Card-b-pic"><img class="Card-b-img" src="assets/media/omg-tfg.webp" alt="Bolsa de papel blanca sobre fondo amarillo brillante. Tiene impreso en rojo un pictograma de dos instrucciones mostrando a alguien vomitando dentro de una bolsa con el texto 'USAR EN CASO DE TFG'." loading="lazy"></picture>
                             <a class="Button-icon" title="Acceder al artículo completo" aria-label="Acceder al artículo completo" href="#">
                                 <svg class="Icon-m">
                                     <use href="#arrow-up-right"></use>
@@ -1598,7 +1600,7 @@
             <div class="Footer-main-wrapper">
                 <div class="Footer-main-left">
                     <a class="Logo-l" title="Universidad de La Laguna" aria-label="Volver a la página de Inicio" href="index.html">
-                        <img class="Logo-media" src="assets/marca/logo-blanco.png" alt="Logo ULL">
+                        <picture class="Logo-media"><img class="Logo-img" src="assets/marca/logo-blanco.webp" alt="Logo ULL"></picture>
                     </a>
                     <p class="Footer-address">Pabellón de Gobierno, C/ Padre Herrera S/N<br>Apartado Postal
                         456<br>38200, San Cristóbal de La Laguna<br>Santa Cruz de Tenerife - España</p>

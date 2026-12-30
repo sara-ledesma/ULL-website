@@ -6,32 +6,33 @@
         width: 100%;
         padding: 0rem 7.5rem;
 
-        display: grid;
-        grid-template-columns: repeat(2, 1fr);
+        display: flex;
+        flex-flow: row nowrap;
+        justify-content: space-between;
         align-items: end;
         gap: 3rem;
 
         .Hero-info {
-            width: 100%;
+            width: 50%;
             min-height: 100%;
-            padding: 10rem 0rem 2rem;
+            padding: 8rem 0rem 2rem;
 
             display: flex;
             flex-flow: column nowrap;
             justify-content: center;
             align-items: start;
-            gap: 2rem;
+            gap: 3rem;
 
             color: var(--color-media-rose);
 
             .Hero-title {
                 font-family: "Special Gothic Expanded One", sans-serif;
-                font-size: var(--typo-h1);
+                font-size: var(--typo-subhero);
             }
 
             .Hero-subtitle {
                 font-family: "Inter Tight", sans-serif;
-                font-size: var(--typo-h6);
+                font-size: var(--typo-h4);
                 font-weight: 400;
                 line-height: 1.2;
             }
@@ -54,21 +55,19 @@
 
                     .Hero-stats-number {
                         font-family: "Special Gothic Expanded One", sans-serif;
-                        font-size: var(--typo-h3);
+                        font-size: var(--typo-h1);
                     }
 
                     .Hero-stats-label {
                         font-family: "Inter Tight", sans-serif;
-                        font-size: var(--typo-h6);
+                        font-size: var(--typo-h4);
                     }
                 }
             }
         }
 
         .Hero-media {
-            width: 100%;
-            min-height: 20rem;
-            background-color: black;
+            width: 50%;
         }
 
     }
@@ -122,9 +121,29 @@
             padding: 0rem 5rem 0rem;
 
             .Hero-info {
+                padding: 10rem 0rem 2rem;
+                gap: 2rem;
 
                 .Hero-title {
                     font-size: var(--typo-h1);
+                }
+
+                .Hero-subtitle {
+                    font-size: var(--typo-h6);
+                }
+
+                .Hero-stats {
+
+                    .Hero-stats-item {
+
+                        .Hero-stats-number {
+                            font-size: var(--typo-h3);
+                        }
+
+                        .Hero-stats-label {
+                            font-size: var(--typo-h6);
+                        }
+                    }
                 }
             }
         }
@@ -168,17 +187,23 @@
     @media (max-width: 868px) {
 
         .Hero-wrapper {
-            gap: 1.5rem;
+            flex-flow: column nowrap;
+            gap: 0rem;
 
             .Hero-info {
+                width: 100%;
                 padding: 3rem 0rem 2rem;
-
-                grid-column: span 2;
                 gap: 1rem;
+
+                z-index: 1;
             }
 
             .Hero-media {
-                grid-column: span 2;
+                width: 70%;
+
+                align-items: end;
+
+                z-index: 0;
             }
 
         }
@@ -187,9 +212,10 @@
     @media (max-width: 768px) {
         .Hero-wrapper {
             padding: 0rem 1rem 0rem;
+            gap: 1rem;
 
             .Hero-info {
-                padding: 3rem 0rem 1.5rem;
+                padding: 1.5rem 0rem 1.5rem;
 
                 grid-column: span 2;
                 gap: 1rem;
@@ -238,6 +264,10 @@
                         }
                     }
                 }
+            }
+
+            .Hero-media{
+                width: 80%;
             }
         }
     }
@@ -370,12 +400,12 @@
                     gap: .25rem;
 
                     .Body-data-label {
-                        font-size: var(--typo-body);
+                        font-size: var(--typo-h6);
                         font-weight: 500;
                     }
 
                     .Body-data-content {
-                        font-size: var(--typo-h5);
+                        font-size: var(--typo-h4);
                         font-weight: 600;
                     }
                 }
@@ -487,6 +517,23 @@
 
         .Body-wrapper {
             padding: 4rem 5rem 8rem;
+
+            .Body-data{
+
+                .Body-data-list{
+
+                    .Body-data-item {
+
+                        .Body-data-label {
+                            font-size: var(--typo-body);
+                        }
+
+                        .Body-data-content {
+                            font-size: var(--typo-h5);
+                        }
+                    }
+                }
+            }
         }
     }
 
@@ -656,6 +703,7 @@
     }
 
     @media (max-width: 768px) {
+        gap: 2rem;
 
         .Proff-title {
             padding: 0rem 1rem;
@@ -707,7 +755,7 @@
             .Works-title {
                 color: var(--color-alert);
                 font-family: "Montserrat", sans-serif;
-                font-size: var(--typo-body);
+                font-size: var(--typo-h6);
                 font-weight: 600;
 
                 text-transform: uppercase;
@@ -726,13 +774,13 @@
                 .Works-info-title {
                     color: var(--color-secondary);
                     font-family: "Special Gothic Expanded One", sans-serif;
-                    font-size: var(--typo-h4);
+                    font-size: var(--typo-h2);
                 }
 
                 .Works-info-author {
                     color: var(--color-secondary);
                     font-family: "Inter Tight", sans-serif;
-                    font-size: var(--typo-h5);
+                    font-size: var(--typo-h3);
                     font-weight: 500;
 
                     line-height: 1.2;
@@ -741,7 +789,7 @@
                 .Works-info-year {
                     color: var(--color-alert);
                     font-family: "Inter Tight", sans-serif;
-                    font-size: var(--typo-h6);
+                    font-size: var(--typo-h4);
                     font-weight: 500;
                 }
             }
@@ -772,6 +820,25 @@
 
             .Works-content {
                 padding: 4rem 5rem 4rem 4rem;
+
+                .Works-title {
+                    font-size: var(--typo-body);
+                }
+
+                .Works-info {
+
+                    .Works-info-title {
+                        font-size: var(--typo-h4);
+                    }
+
+                    .Works-info-author {
+                        font-size: var(--typo-h5);
+                    }
+
+                    .Works-info-year {
+                        font-size: var(--typo-h6);
+                    }
+                } 
             }
         }
     }

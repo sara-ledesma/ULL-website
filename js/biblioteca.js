@@ -120,6 +120,52 @@
 }) */
 
 
+/* NAVIGATION *************/
+
+//1. Cuando hago CLICK en .Nav--studies
+
+    //TODOS .Header-menu-link le REMOVE isActive
+    //TODOS .Megamenu-section le REMOVE isVisible
+
+    //.Link--studies le ADD isActive
+
+    //.Header-main-menu le ADD isOpen
+
+    //.Header--close le ADD isActive
+
+    //.Header-megamenu le ADD isOpen
+
+    //.Megamenu--studies le ADD isVisible
+
+    //.Header--hambur le REMOVE isActive
+
+// handler: abrirStudies
+/* navStudies.addEventListener(`click`, ()=>{
+
+    quitarActivos()
+
+    linkStudies.classList.add(`isActive`)
+
+    linksMenu.classList.add(`isOpen`)
+
+    cross.classList.add(`isActive`)
+
+    megamenu.classList.add(`isOpen`)
+
+    sectionStudies.classList.add(`isVisible`)
+
+    hambur.classList.remove(`isActive`)
+} */
+
+//2. Solo SI .Nav--studies se encuentra en el docuemnto HTML (existe)
+
+    //Cuando hago CLICK en .Nav--studies --> EJECUTA abrirStudies
+
+/* if (navStudies) {
+    navStudies.addEventListener(`click`, abrirStudies)
+} */
+
+
 /* SOLUCIÓN **********/
 
 (()=>{
@@ -131,7 +177,10 @@
     const megamenu = header.querySelector(`.Header-megamenu`)
     const sections = header.querySelectorAll(`.Megamenu-section`)
     const backs = header.querySelectorAll(`.Header--back`)
-    
+    const navStudies = document.querySelector(`.Nav--studies`)
+    const linkStudies = header.querySelector(`.Link--studies`)
+    const sectionStudies = header.querySelector(`.Megamenu--studies`)
+
     const quitarActivos = ()=>{
         links.forEach((_,i)=>{
             links[i].classList.remove(`isActive`)
@@ -168,6 +217,18 @@
             megamenu.classList.remove(`isOpen`)
         })
     })
+    const abrirStudies = ()=>{
+        quitarActivos()
+        linkStudies.classList.add(`isActive`)
+        linksMenu.classList.add(`isOpen`)
+        cross.classList.add(`isActive`)
+        megamenu.classList.add(`isOpen`)
+        sectionStudies.classList.add(`isVisible`)
+        hambur.classList.remove(`isActive`)
+    }
+    if (navStudies) {
+        navStudies.addEventListener(`click`, abrirStudies)
+    }
     
     links.forEach( abrirMegamenu )
     cross.addEventListener(`click`, cerrarMegamenu)

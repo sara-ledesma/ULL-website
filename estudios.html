@@ -8,7 +8,7 @@
     <meta name="description"
         content="Oferta de estudios de máster impartidos por la Universidad de La Laguna, a elegir entre una diversidad de disciplinas, modalidades y especializaciones.">
     <title>Másteres universitarios | ULL</title>
-    <link rel="icon" type="image/png" href="assets/marca/favicon.png">
+    <link rel="icon" type="image/webp" href="assets/marca/favicon.webp">
     <!-- Primary Meta Tags -->
     <meta name="title" content="Estudios de máster. Universidad de La Laguna"/>
     <!-- Open Graph / Meta -->
@@ -71,7 +71,7 @@
                     <li class="Header-main-logo">
                         <h1 class="Header-main-h1">
                             <a class="Logo-m" title="Universidad de La Laguna" aria-label="Volver a la página de Inicio" href="index.html">
-                                <img class="Logo-media" src="assets/marca/logo-blanco.png" alt="Logo ULL. Universidad de La Laguna">
+                                <picture class="Logo-media"><img class="Logo-img" src="assets/marca/logo-blanco.webp" alt="Logo ULL. Universidad de La Laguna"></picture>
                             </a>
                         </h1>
                     </li>
@@ -85,7 +85,7 @@
                                     </svg>
                                 </a>
                             </li>
-                            <li class="Header-menu-link">
+                            <li class="Header-menu-link Link--studies">
                                 <a class="Button-m Button-m--menu" title="Oferta educativa y procesos de acceso" href="#">
                                     <p class="Button-m-label">Estudios</p>
                                     <svg class="Icon-l">
@@ -334,9 +334,7 @@
                                 </a>
                             </article>
                             <picture class="Megamenu-media-picture">
-                                <!-- SOURCE => solo en el header (3 tamaños para optimizar visión en pantallas (zoom)) -->
-                                <source media="(min-width: 1200px) and (device-pixel-ratio:2)" srcset="assets/">
-                                <img class="Megamenu-media-img" src="" alt="" loading="lazy">
+                                <img class="Megamenu-media-img" src="assets/art/megamenu-uni.webp" alt="Ilustración gráfica en azul brillante y rosa palo de la entrada de la Facultad de Filosofía, con su letrero en la parte superior, un arco metálico, con puertas dobles y barandillas." loading="lazy">
                             </picture>
                         </div>
                     </div>
@@ -521,9 +519,9 @@
                                     </svg>
                                 </a>
                             </article>
-                            <div class="Megamenu-media-picture">
-                                <img class="Megamenu-media-img" src="" alt="" loading="lazy">
-                            </div>
+                            <picture class="Megamenu-media-picture">
+                                <img class="Megamenu-media-img" src="assets/art/megamenu-study.webp" alt="Ilustración en gris oscuro y verde lima de un edificio universitario moderno de fachada circular, con una escalinata amplia de acceso y pequeñas palmeras a los lados." loading="lazy">
+                            </picture>
                         </div>
                     </div>
                 </div>
@@ -692,9 +690,9 @@
                                     </svg>
                                 </a>
                             </article>
-                            <div class="Megamenu-media-picture">
-                                <img class="Megamenu-media-img" src="" alt="" loading="lazy">
-                            </div>
+                            <picture class="Megamenu-media-picture">
+                                <img class="Megamenu-media-img" src="assets/art/megamenu-research.webp" alt="Ilustración en duocolor de amarillo pálido y naranja de la fachada de las facultades de Física y Matemáticas, con hileras de ventanas y varias palmeras altas en primer plano." loading="lazy">
+                            </picture>
                         </div>
                     </div>
                 </div>
@@ -868,9 +866,9 @@
                                     </svg>
                                 </a>
                             </article>
-                            <div class="Megamenu-media-picture">
-                                <img class="Megamenu-media-img" src="" alt="" loading="lazy">
-                            </div>
+                            <picture class="Megamenu-media-picture">
+                                <img class="Megamenu-media-img" src="assets/art/megamenu-inter.webp" alt="Ilustración en dos tonos, marrón rojizo y amarillo, de la fachada simétrica de un edificio universitario con un volumen cilíndrico central, pilares y ventanas rectangulares." loading="lazy">
+                            </picture>
                         </div>
                     </div>
                 </div>
@@ -1044,9 +1042,9 @@
                                     </svg>
                                 </a>
                             </article>
-                            <div class="Megamenu-media-picture">
-                                <img class="Megamenu-media-img" src="" alt="" loading="lazy">
-                            </div>
+                            <picture class="Megamenu-media-picture">
+                                <img class="Megamenu-media-img" src="assets/art/megamenu-life.webp" alt="Ilustración gráfica en azul y azul muy claro de la fachada principal y la escalinata de un edificio histórico con tres arcos de entrada y una torre central." loading="lazy">
+                            </picture>
                         </div>
                     </div>
                 </div>
@@ -1060,7 +1058,12 @@
     <main>
 
         <div class="Navigation">
-            <span class="Navigation-label">Estudios / Másteres</span>
+            <button class="Navigation-link Nav--studies" title="Volver a Estudios" aria-label="Volver a Estudios">
+                <p class="Navigation-label">Estudios / </p>
+            </button>
+            <a class="Navigation-link" href="estudios.html" title="Volver a Másteres">
+                <p class="Navigation-label">Másteres</p>
+            </a>
         </div>
 
         <div class="Hero">
@@ -1163,10 +1166,10 @@
                     <ul class="Drop-info-wrapper">
                         <li class="Drop-info-column">
                             <p class="Drop-info-address">Avda. Astrofísico Francisco Sánchez, SN. Edificio Calabaza 38200 San Cristóbal de La Laguna.</p>
-                            <a class="Link-m" title="Número de teléfono de la Escuela de Másteres" href="#">
+                            <a class="Link-m" title="Número de teléfono de la Escuela de Másteres" href="tel:+34922318207">
                                 <span class="Link-m-label">+34 922 31 82 07</span>
                             </a>
-                            <a class="Link-m" title="Correo electrónico de la Escuela de Másteres" href="#">
+                            <a class="Link-m" title="Correo electrónico de la Escuela de Másteres" href="mailto:master@ull.es">
                                 <span class="Link-m-label">master@ull.es</span>
                             </a>
                             <div class="Drop-info-contact">
@@ -1241,7 +1244,7 @@
                 <div class="Branch-galery">
                     <article class="Card-b Card-b--study">
                         <div class="Card-b-media">
-                            <img src="" alt="" class="Card-b-img" loading="lazy">
+                            <picture class="Card-b-pic"><img src="assets/estudios/huma-filosofia.webp" alt="Primer plano de un portátil abierto con un cuaderno encima y un lápiz de madera apoyado en sus páginas. Al fondo, desenfocada, se distingue una taza blanca." class="Card-b-img" loading="lazy"></picture>
                             <a class="Button-icon" title="Acceder al artículo completo" aria-label="Acceder al artículo completo" href="#">
                                 <svg class="Icon-m">
                                     <use href="#arrow-up-right"></use>
@@ -1262,7 +1265,7 @@
                     </article>
                     <article class="Card-b Card-b--study">
                         <div class="Card-b-media">
-                            <img src="" alt="" class="Card-b-img" loading="lazy">
+                            <picture class="Card-b-pic"><img src="assets/estudios/huma-genero.webp" alt="Símbolos de madera del género masculino en lila y del femenino en amarillo, separados por un signo igual blanco sobre un fondo dividido en los mismos dos colores." class="Card-b-img" loading="lazy"></picture>
                             <a class="Button-icon" title="Acceder al artículo completo" aria-label="Acceder al artículo completo" href="#">
                                 <svg class="Icon-m">
                                     <use href="#arrow-up-right"></use>
@@ -1280,7 +1283,7 @@
                     </article>
                     <article class="Card-b Card-b--study">
                         <div class="Card-b-media">
-                            <img src="" alt="" class="Card-b-img" loading="lazy">
+                            <picture class="Card-b-pic"><img src="assets/estudios/huma-religion.webp" alt="Primer plano de varias manos sosteniendo velas blancas encendidas y protegiendo las llamas, con personas desenfocadas vestidas con abrigo y bufanda al fondo." class="Card-b-img" loading="lazy"></picture>
                             <a class="Button-icon" title="Acceder al artículo completo" aria-label="Acceder al artículo completo" href="#">
                                 <svg class="Icon-m">
                                     <use href="#arrow-up-right"></use>
@@ -1301,7 +1304,7 @@
                     </article>
                     <article class="Card-b Card-b--study">
                         <div class="Card-b-media">
-                            <img src="" alt="" class="Card-b-img" loading="lazy">
+                            <picture class="Card-b-pic"><img src="assets/estudios/huma-cultura.webp" alt="Collage artístico multicolor compuesto por numerosas siluetas de rostros humanos de perfil en distintos tonos, representando la diversidad cultural y social." class="Card-b-img" loading="lazy"></picture>
                             <a class="Button-icon" title="Acceder al artículo completo" aria-label="Acceder al artículo completo" href="#">
                                 <svg class="Icon-m">
                                     <use href="#arrow-up-right"></use>
@@ -1324,7 +1327,7 @@
                 <div class="Branch-galery">
                     <article class="Card-b Card-b--study">
                         <div class="Card-b-media">
-                            <img src="" alt="" class="Card-b-img" loading="lazy">
+                            <picture class="Card-b-pic"><img src="assets/estudios/ciencias-astrofisica.webp" alt="Composición artística con fondo espacial salpicado de puntos blancos, recortes de planetas pintados en acuarela amarillo, azul y negro, y siluetas de constelaciones plateadas." class="Card-b-img" loading="lazy"></picture>
                             <a class="Button-icon" title="Acceder al artículo completo" aria-label="Acceder al artículo completo" href="#">
                                 <svg class="Icon-m">
                                     <use href="#arrow-up-right"></use>
@@ -1342,7 +1345,7 @@
                     </article>
                     <article class="Card-b Card-b--study">
                         <div class="Card-b-media">
-                            <img src="" alt="" class="Card-b-img" loading="lazy">
+                            <picture class="Card-b-pic"><img src="assets/estudios/ciencias-matematicas.webp" alt="Primer plano de una pizarra blanca con ecuaciones matemáticas y fórmulas algebraicas escritas a mano con rotulador negro, con varios términos tachados en rojo." class="Card-b-img" loading="lazy"></picture>
                             <a class="Button-icon" title="Acceder al artículo completo" aria-label="Acceder al artículo completo" href="#">
                                 <svg class="Icon-m">
                                     <use href="#arrow-up-right"></use>
@@ -1363,7 +1366,7 @@
                     </article>
                     <article class="Card-b Card-b--study">
                         <div class="Card-b-media">
-                            <img src="" alt="" class="Card-b-img" loading="lazy">
+                            <picture class="Card-b-pic"><img src="assets/estudios/ciencias-molecular.webp" alt="Representación tridimensional de una estructura molecular sobre fondo naranja desenfocado, formada por esferas rojas y una esfera amarilla central unidas por barras." class="Card-b-img" loading="lazy"></picture>
                             <a class="Button-icon" title="Acceder al artículo completo" aria-label="Acceder al artículo completo" href="#">
                                 <svg class="Icon-m">
                                     <use href="#arrow-up-right"></use>
@@ -1384,7 +1387,7 @@
                     </article>
                     <article class="Card-b Card-b--study">
                         <div class="Card-b-media">
-                            <img src="" alt="" class="Card-b-img" loading="lazy">
+                            <picture class="Card-b-pic"><img src="assets/estudios/ciencias-quimica.webp" alt="Una mano con guante utiliza una espátula para verter polvo en un vaso de precipitados, junto a varios matraces de laboratorio iluminados en tonos morados y rosas." class="Card-b-img" loading="lazy"></picture>
                             <a class="Button-icon" title="Acceder al artículo completo" aria-label="Acceder al artículo completo" href="#">
                                 <svg class="Icon-m">
                                     <use href="#arrow-up-right"></use>
@@ -1402,7 +1405,7 @@
                     </article>
                     <article class="Card-b Card-b--study">
                         <div class="Card-b-media">
-                            <img src="" alt="" class="Card-b-img" loading="lazy">
+                            <picture class="Card-b-pic"><img src="assets/estudios/ciencias-biodiversidad.webp" alt="Paisaje costero soleado con grandes acantilados rocosos junto al mar azul oscuro. En primer plano a la izquierda destacan unas pencas o tuneras verdes con espinas." class="Card-b-img" loading="lazy"></picture>
                             <a class="Button-icon" title="Acceder al artículo completo" aria-label="Acceder al artículo completo" href="#">
                                 <svg class="Icon-m">
                                     <use href="#arrow-up-right"></use>
@@ -1425,7 +1428,7 @@
                 <div class="Branch-galery">
                     <article class="Card-b Card-b--study">
                         <div class="Card-b-media">
-                            <img src="" alt="" class="Card-b-img" loading="lazy">
+                            <picture class="Card-b-pic"><img src="assets/estudios/salud-biomedicina.webp" alt="Investigadora de perfil con gorro, mascarilla, gafas protectoras y guantes azules mirando a través de un microscopio en un laboratorio iluminado con luz azul." class="Card-b-img" loading="lazy"></picture>
                             <a class="Button-icon" title="Acceder al artículo completo" aria-label="Acceder al artículo completo" href="#">
                                 <svg class="Icon-m">
                                     <use href="#arrow-up-right"></use>
@@ -1443,7 +1446,7 @@
                     </article>
                     <article class="Card-b Card-b--study">
                         <div class="Card-b-media">
-                            <img src="" alt="" class="Card-b-img" loading="lazy">
+                            <picture class="Card-b-pic"><img src="assets/estudios/salud-tropicales.webp" alt="Fotografía macro de hojas y brotes de plantas amarillentas y húmedas con gotas de agua, contrastando sobre un cielo azul intenso." class="Card-b-img" loading="lazy"></picture>
                             <a class="Button-icon" title="Acceder al artículo completo" aria-label="Acceder al artículo completo" href="#">
                                 <svg class="Icon-m">
                                     <use href="#arrow-up-right"></use>
@@ -1461,7 +1464,7 @@
                     </article>
                     <article class="Card-b Card-b--study">
                         <div class="Card-b-media">
-                            <img src="" alt="" class="Card-b-img" loading="lazy">
+                            <picture class="Card-b-pic"><img src="assets/estudios/salud-cuidados.webp" alt="Dos profesionales sanitarias con uniforme azul y mascarilla. Una de ellas, con guantes, ayuda a la otra a vestirse una bata o prenda protectora blanca." class="Card-b-img" loading="lazy"></picture>
                             <a class="Button-icon" title="Acceder al artículo completo" aria-label="Acceder al artículo completo" href="#">
                                 <svg class="Icon-m">
                                     <use href="#arrow-up-right"></use>
@@ -1484,7 +1487,7 @@
                 <div class="Branch-galery">
                     <article class="Card-b Card-b--study">
                         <div class="Card-b-media">
-                            <img src="" alt="" class="Card-b-img" loading="lazy">
+                            <picture class="Card-b-pic"><img src="assets/estudios/sociales-analisis.webp" alt="Diagrama de red social sobre fondo claro formado por fichas cuadradas de colores con iconos de personas conectadas por líneas. Una mano añade una nueva ficha azul." class="Card-b-img" loading="lazy"></picture>
                             <a class="Button-icon" title="Acceder al artículo completo" aria-label="Acceder al artículo completo" href="#">
                                 <svg class="Icon-m">
                                     <use href="#arrow-up-right"></use>
@@ -1502,7 +1505,7 @@
                     </article>
                     <article class="Card-b Card-b--study">
                         <div class="Card-b-media">
-                            <img src="" alt="" class="Card-b-img" loading="lazy">
+                            <picture class="Card-b-pic"><img src="assets/estudios/sociales-abogacia.webp" alt="Primer plano de una balanza de la justicia de bronce sobre fondo blanco, con uno de los platillos enfocado en primer plano y el otro ligeramente desenfocado." class="Card-b-img" loading="lazy"></picture>
                             <a class="Button-icon" title="Acceder al artículo completo" aria-label="Acceder al artículo completo" href="#">
                                 <svg class="Icon-m">
                                     <use href="#arrow-up-right"></use>
@@ -1523,7 +1526,7 @@
                     </article>
                     <article class="Card-b Card-b--study">
                         <div class="Card-b-media">
-                            <img src="" alt="" class="Card-b-img" loading="lazy">
+                            <picture class="Card-b-pic"><img src="assets/estudios/sociales-bioetica.webp" alt="Rana arbórea de garganta naranja y patas naranjas y azules asomándose por el borde de una hoja verde perforada, sobre un fondo natural desenfocado." class="Card-b-img" loading="lazy"></picture>
                             <a class="Button-icon" title="Acceder al artículo completo" aria-label="Acceder al artículo completo" href="#">
                                 <svg class="Icon-m">
                                     <use href="#arrow-up-right"></use>
@@ -1544,7 +1547,7 @@
                     </article>
                     <article class="Card-b Card-b--study">
                         <div class="Card-b-media">
-                            <img src="" alt="" class="Card-b-img" loading="lazy">
+                            <picture class="Card-b-pic"><img src="assets/estudios/sociales-regional.webp" alt="Persona sosteniendo con ambas manos un mapa topográfico desplegado de una zona montañosa al aire libre, con vegetación desenfocada de fondo." class="Card-b-img" loading="lazy"></picture>
                             <a class="Button-icon" title="Acceder al artículo completo" aria-label="Acceder al artículo completo" href="detalle.html">
                                 <svg class="Icon-m">
                                     <use href="#arrow-up-right"></use>
@@ -1562,7 +1565,7 @@
                     </article>
                     <article class="Card-b Card-b--study">
                         <div class="Card-b-media">
-                            <img src="" alt="" class="Card-b-img" loading="lazy">
+                            <picture class="Card-b-pic"><img src="assets/estudios/sociales-rrhh.webp" alt="Grupo numeroso de figuras de madera sin pintar, que representan a personas, agrupados sobre una superficie blanca y lisa." class="Card-b-img" loading="lazy"></picture>
                             <a class="Button-icon" title="Acceder al artículo completo" aria-label="Acceder al artículo completo" href="#">
                                 <svg class="Icon-m">
                                     <use href="#arrow-up-right"></use>
@@ -1580,7 +1583,7 @@
                     </article>
                     <article class="Card-b Card-b--study">
                         <div class="Card-b-media">
-                            <img src="" alt="" class="Card-b-img" loading="lazy">
+                            <picture class="Card-b-pic"><img src="assets/estudios/sociales-turismo.webp" alt="Dos turistas en primer plano consultando un mapa desplegado al aire libre, mientras frente a ellos otra persona sostiene una cámara de fotos analógica." class="Card-b-img" loading="lazy"></picture>
                             <a class="Button-icon" title="Acceder al artículo completo" aria-label="Acceder al artículo completo" href="#">
                                 <svg class="Icon-m">
                                     <use href="#arrow-up-right"></use>
@@ -1603,7 +1606,7 @@
                 <div class="Branch-galery">
                     <article class="Card-b Card-b--study">
                         <div class="Card-b-media">
-                            <img src="" alt="" class="Card-b-img" loading="lazy">
+                            <picture class="Card-b-pic"><img src="assets/estudios/ingenieria-ciberseguridad.webp" alt="Manos escribiendo en un portátil en un entorno oscuro, con líneas de código de programación y ventanas de terminal proyectadas en primer plano en tonos azules, verdes y violetas." class="Card-b-img" loading="lazy"></picture>
                             <a class="Button-icon" title="Acceder al artículo completo" aria-label="Acceder al artículo completo" href="#">
                                 <svg class="Icon-m">
                                     <use href="#arrow-up-right"></use>
@@ -1624,7 +1627,7 @@
                     </article>
                     <article class="Card-b Card-b--study">
                         <div class="Card-b-media">
-                            <img src="" alt="" class="Card-b-img" loading="lazy">
+                            <picture class="Card-b-pic"><img src="assets/estudios/ingenieria-videojuegos.webp" alt="Primer plano de la mano de una persona usando un ratón de ordenador negro frente a una pantalla desenfocada que muestra un programa de diseño con ruedas de color." class="Card-b-img" loading="lazy"></picture>
                             <a class="Button-icon" title="Acceder al artículo completo" aria-label="Acceder al artículo completo" href="#">
                                 <svg class="Icon-m">
                                     <use href="#arrow-up-right"></use>
@@ -1660,9 +1663,9 @@
                         </svg>
                     </a>
                 </div>
-                <div class="Promo-media">
-                    <img src="" alt="" class="Promo-media-img" loading="lazy">
-                </div>
+                <picture class="Promo-media">
+                    <img src="assets/art/biblioteca-universitaria.webp" alt="Ilustración en dos tonos, violeta y azul claro, de la fachada de la biblioteca universitaria vista desde abajo, con hileras de ventanas, una estructura circular en la azotea y siluetas de árboles." class="Promo-media-img" loading="lazy">
+                </picture>
             </article>
             </div>
             </div>
@@ -1708,7 +1711,7 @@
             <div class="Footer-main-wrapper">
                 <div class="Footer-main-left">
                     <a class="Logo-l" title="Universidad de La Laguna" aria-label="Volver a la página de Inicio" href="index.html">
-                        <img class="Logo-media" src="assets/marca/logo-blanco.png" alt="Logo ULL">
+                        <picture class="Logo-media"><img class="Logo-img" src="assets/marca/logo-blanco.webp" alt="Logo ULL"></picture>
                     </a>
                     <p class="Footer-address">Pabellón de Gobierno, C/ Padre Herrera S/N<br>Apartado Postal
                         456<br>38200, San Cristóbal de La Laguna<br>Santa Cruz de Tenerife - España</p>

@@ -4,14 +4,18 @@
 
 //1. Cuando hago CLICK en .Btns--drop
 
+    //.Icon-m le TOGGLE isActive
     //.Drop-info le TOGGLE isOpen
 
 // handler: toggleDrop
 /*
+    iconM.classList.toggle(`isActive`)
     dropInfo.classList.toggle(`isOpen`)
 */
 
 //2. Cuando hago CLICK en .Btns--drop
+
+    //.Icon-m le TOGGLE isActive
 
     //si .Drop-info SÍ contiene isOpen
         //.Drop-info le REMOVE isOpen
@@ -21,6 +25,8 @@
 
 // handler: condicionalDrop
 /*
+    iconM.classList.toggle(`isActive`)
+
     if (dropInfo.classList.contains(`isOpen`)) {
 
         dropInfo.classList.remove(`isOpen`)
@@ -29,13 +35,6 @@
 
         dropInfo.classList.add(`isOpen`)
     }
-*/
-
-//+ .Icon-m le TOGGLE isActive
-
-// handler: NO ES NECESARIO (rotateIcon)
-/*
-    iconM.classList.toggle(`isActive`)
 */
 
 
