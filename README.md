@@ -10,6 +10,7 @@ El repositorio contiene 3 páginas HTML, 4 hojas de estilo CSS, 3 archivos de Ja
 
 ## Índice
 
+- [Cómo visualizar el proyecto](#cómo-visualizar/revisar-el-proyecto)
 - [Páginas disponibles](#páginas-disponibles)
 - [Tecnologías utilizadas](#tecnologías-utilizadas)
 - [Estructura del proyecto](#estructura-del-proyecto)
@@ -19,8 +20,17 @@ El repositorio contiene 3 páginas HTML, 4 hojas de estilo CSS, 3 archivos de Ja
 - [Megamenú](#megamenú)
 - [Responsive](#responsive)
 - [Recursos y assets](#recursos-y-assets)
-- [Cómo ejecutar el proyecto](#cómo-ejecutar-el-proyecto)
 - [Estado actual y límites](#estado-actual-y-límites)
+
+---
+
+## Cómo visualizar/revisar el proyecto
+
+El proyecto puede visualizarse en línea desde su publicación en GitHub Pages: https://sara-ledesma.github.io/ULL-website/
+
+Y de forma secundaria, como 'back-up', también en línea a través del dominio personal: https://www.saraledesma.net
+
+Siempre se puede explorar y revisar todos los archivos que conforman el proyecto a través del repositorio de GitHub: https://github.com/sara-ledesma/ULL-website
 
 ---
 
@@ -513,17 +523,6 @@ Aunque los colores y tipografías utilizadas en este proyecto forman parte del r
 - Special Gothic Expanded One: peso regular.
 
 Las tipografías se cargan mediante `@font-face` desde `biblioteca.css`.
-
----
-
-## Cómo ejecutar el proyecto
-
-El proyecto puede visualizarse en línea desde su publicación en GitHub Pages: https://sara-ledesma.github.io/ULL-website/
-Y de forma secundaria, como 'back-up', a través del domicio personal: https://www.saraledesma.net
-
-Siempre se puede explorar y revisar todos los archivos qeu conforman el proyecto a través del repositorio de GitHub: https://github.com/sara-ledesma/ULL-website
-
----
 
 ## Estado actual y límites
 
