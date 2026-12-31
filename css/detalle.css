@@ -1,3 +1,34 @@
+/* ––––––––––––––––––––––––––––
+detalle.css
+- Hero
+- Menú rápido
+- Cuerpo de página (ft. acordeón)
+- Profesorado
+- Trabajos finales
+- Inspiración
+–––––––––––––––––––––––––––– */
+
+
+
+/* HERO –––––––––––––––––––––––––––––––––––––––––––––––––-*/
+
+/*––––––– Hero –––––*/
+/*  Descripción: estilo para el encabezado de la página detalle de cada estudio
+    Estructura: 
+        - Hero-wrapper
+            - Hero-info
+                - Hero-title
+                - Hero-subtitle
+                - Hero-stats
+                    - Hero-stats-item
+                        - Hero-stats-number
+                        - Hero-stats-label
+            - Hero-media
+                - Hero-media-img
+        - Hero-links
+            - Btns--download
+            - Btns--info
+*/
 .Hero {
     width: 100%;
     background-color: var(--color-media-green);
@@ -273,6 +304,17 @@
     }
 }
 
+
+
+/* MENÚ RÁPIDO ––––––––––––––––––––––––––––––––––––––––––*/
+
+/*––––––– Quickmenu –––––*/
+/*  Descripción: estilo para el menú rápido
+    Estructura: 
+        - Quickmenu-wrapper
+            - Wrapper-top / Button-l
+                - Button-l
+*/
 .Quickmenu {
     width: 100%;
     border-top: solid var(--color-primary) .0625rem;
@@ -332,6 +374,31 @@
     }
 }
 
+
+
+/* CUERPO DE PÁGINA –––––––––––––––––––––––––––––––––––––––––––––––––-*/
+
+/*––––––– Body –––––*/
+/*  Descripción: estilo para el cuerpo de cada página detalle de cualquier estudio
+    Estructura: 
+        - Body-wrapper
+            - Body-title
+            - Body-press
+                - Body-body
+            - Body-data
+                - Body-data-list
+                    - Body-data-item
+                        - Body-data-label
+                        - Body-data-content
+                - List--top
+                - List--mid
+                - List--bottom
+            - Body-accordion
+                - Accordion-section
+                    - Button-m
+                    - Accordion-info
+                        - Accordion-body
+*/
 .Body {
     width: 100%;
 
@@ -630,6 +697,19 @@
     }
 }
 
+
+
+/* GALERÍA DE PROFESORADO –––––––––––––––––––––––––––––––––––––––––––––––––-*/
+
+/*––––––– Proff –––––*/
+/*  Descripción: estilo para la galería de los perfiles de los docentes que imparten el estudio
+    Estructura: 
+        - Proff-link
+            - Button-m
+        - Proff-title
+            - Proff-galery
+                - Card-c
+*/
 .Proff {
     width: 100%;
     background-color: var(--color-accent);
@@ -716,6 +796,25 @@
 }
 
 
+
+/* TRABAJOS FINALES –––––––––––––––––––––––––––––––––––––––––––––––––-*/
+
+/*––––––– Works –––––*/
+/*  Descripción: estilo para la sección destacada promocional de trabajos finales realizados durante el estudio
+    Estructura: 
+        - Works-wrapper
+            - Works-media
+                - Works-media-img
+            - Works-content
+                - Works-title
+                - Works-info
+                    - Works-info-title
+                    - Works-info-author
+                    - Works-info-year
+                - Button-m
+        - Works-link
+            - Button-m
+*/
 .Works {
     width: 100%;
 
@@ -900,6 +999,21 @@
     }
 }
 
+
+
+/* CIERRE INSPIRADOR –––––––––––––––––––––––––––––––––––––––––––––––––-*/
+
+/*––––––– Inspo –––––*/
+/*  Descripción: estilo para la cita de cierra motivadora (CTA)
+    Estructura: 
+        - Inspo-wrapper
+            - Inspo-quote
+                - Inspo-symbol
+                - Inspo-text
+        - Inspo-links
+            - Btns--download
+            - Btns--info
+*/
 .Inspo {
     width: 100%;
     padding: 6rem 7.5rem 9rem;

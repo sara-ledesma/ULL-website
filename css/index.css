@@ -1,3 +1,34 @@
+/* ––––––––––––––––––––––––––––
+index.css
+- Hero
+- Menú rápido
+- Portafolio (Oferta y Proyectos-carroussel)
+- Promo
+- Misión
+- Agenda
+- Blog
+–––––––––––––––––––––––––––– */
+
+
+
+
+/* HERO –––––––––––––––––––––––––––––––––––––––––––*/
+
+/*––––––– Hero –––––*/
+/*  Descripción: estilo para el encabezado de la página principal
+    Estructura: 
+        - Hero-article
+            - Hero-article-content
+                - Hero-article-info
+                    - Hero-article-tags
+                        - Hero-article-label
+                            - Badge-m
+                    - Hero-article-title
+                    - Hero-article-body
+                - Button-m
+            - Hero-article-media
+                - Hero-article-img
+*/
 .Hero {
     width: 100%;
 
@@ -157,6 +188,15 @@
     }
 }
 
+
+/* MENÚ RÁPIDO ––––––––––––––––––––––––––––––––––––––––––*/
+
+/*––––––– Quickmenu –––––*/
+/*  Descripción: estilo para el menú rápido
+    Estructura: 
+        - Quickmenu-wrapper
+            - Button-l
+*/
 .Quickmenu {
     width: 100%;
     border-top: solid var(--color-primary) .0625rem;
@@ -213,6 +253,27 @@
     }
 }
 
+
+/* PORTAFOLIO PROMOCIONAL ––––––––––––––––––––––––––––––*/
+
+/*––––––– Portfolio –––––*/
+/*  Descripción: estilo para el portafolio promocional con la oferta y los proyectos del Alumni
+    Estructura: 
+        - Portfolio-offer
+            - Offer-title
+            - Offer-nav
+                - Offer-nav-item
+                    - Button-xl
+        - Portfolio-projects
+            - Projects-title
+            - Projects-wrapper
+                - Projects-nav
+                    - Page-short
+                    - Status-bar
+                - Carroussel
+                    - Carroussel-wrapper
+                        - Carroussel-img / Card-a
+*/
 .Portfolio {
     width: 100%;
     margin-top: 6.5rem;
@@ -439,11 +500,29 @@
     }
 }
 
+/* BANNER PROMOCIONAL ––––––––––––––––––––––––––––*/
+
 .Promo {
     width: 100%;
     margin-top: 6rem;
 }
 
+
+/* MISIÓN ––––––––––––––––––––––––––––––––––––––––––*/
+
+/*––––––– Mission –––––*/
+/*  Descripción: estilo para la promoción de la misión institucional
+    Estructura: 
+        - Mission-media
+            - Mission-media-img
+        - Mission-info
+            - Mission-title
+            - Mission-stats
+                - Mission-stats-item
+                    - Mission-stats-number
+                    - Mission-stats-label
+            - Button-m
+*/
 .Mission {
     width: 100%;
     min-height: 70vh;
@@ -590,6 +669,18 @@
     }
 }
 
+
+/* PREVIEW AGENDA –––––––––––––––––––––––––––––––––––––––––––––*/
+
+/*––––––– Agenda –––––*/
+/*  Descripción: estilo para la galería promocional de la agenda
+    Estructura: 
+        - Agenda-link
+        - Agenda-content
+            - Agenda-title
+            - Agenda-galery
+                - Card-b
+*/
 .Agenda {
     width: 100%;
 
@@ -689,6 +780,19 @@
 
 }
 
+
+/* PREVIEW BLOG ––––––––––––––––––––––––––––––––––––––*/
+
+/*––––––– Blog –––––*/
+/*  Descripción: estilo para la vista rápida del blog institucional
+    Estructura: 
+        - Blog-link
+        - Blog-content
+            - Blog-title
+            - Blog-galery
+                - Blog-galery-section
+                    - Blog-galery-column
+*/
 .Blog {
     width: 100%;
     background-color: var(--color-tertiary);

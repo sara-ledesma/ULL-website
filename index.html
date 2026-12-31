@@ -1,3 +1,10 @@
+<!--  
+Descripción: Este archivo HTML contiene la página principal del sitio web.
+Estructura general:
+- Cabecera y Menú de navegación
+- Contenido principal
+- Pie de página
+-->
 <!DOCTYPE html>
 <html lang="es">
 
@@ -13,16 +20,16 @@
     <meta name="title" content="Universidad de La Laguna"/>
     <!-- Open Graph / Meta -->
     <meta property="og:type" content="website"/>
-    <meta property="og:url" content="https://github.com/sara-ledesma/Proyecto1.Mano-Hub"/>
+    <meta property="og:url" content="https://github.com/sara-ledesma/ULL-website"/>
     <meta property="og:title" content="Universidad de La Laguna"/>
     <meta property="og:description" content="Portal web institucional de la Universidad de La Laguna, centro público de educación superior e investigación en Canarias con más de 200 años de historia." />
-    <meta property="og:image" content="https://github.com/sara-ledesma/Proyecto1.Mano-Hub/blob/33007943f503c3924a617b9cf90bb2550abae9a8/assets/media/dia-agricultura.jpg"/>
+    <meta property="og:image" content="https://github.com/sara-ledesma/ULL-website/blob/8e5f89f9ecc9fc8d3c6f360469544fad92d488ed/assets/media/dia-agricultura480.webp"/>
     <!-- X (Twitter) -->
     <meta property="twitter:card" content="summary_large_image" />
-    <meta property="twitter:url" content="https://github.com/sara-ledesma/Proyecto1.Mano-Hub" />
+    <meta property="twitter:url" content="https://github.com/sara-ledesma/ULL-website" />
     <meta property="twitter:title" content="Universidad de La Laguna" />
     <meta property="twitter:description" content="Portal web institucional de la Universidad de La Laguna, centro público de educación superior e investigación en Canarias con más de 200 años de historia." />
-    <meta property="twitter:image" content="https://github.com/sara-ledesma/Proyecto1.Mano-Hub/blob/33007943f503c3924a617b9cf90bb2550abae9a8/assets/media/dia-agricultura.jpg" />
+    <meta property="twitter:image" content="https://github.com/sara-ledesma/ULL-website/blob/8e5f89f9ecc9fc8d3c6f360469544fad92d488ed/assets/media/dia-agricultura480.webp" />
     <!-- Style and Interaction links -->
     <link rel="stylesheet" href="css/biblioteca.css">
     <link rel="stylesheet" href="css/index.css">
@@ -37,13 +44,20 @@
 
 
 <body>
-
+<!--
+    Ancla invisible para la funcionalidad 'back-to-top'
+    Descripción: Elemento invisible situado al inicio de cada página del sitio web cuya única función es actuar como el destino del enlace atribuido al botón "Back-top", encontrado al final de <main>.
+-->
     <div id="Top-button" class="Top-button"></div>
 
-
+<!--
+    Cabecera + menú/megamenú de navegación global del sitio web
+    Descripción: Elemento 'sticky' que se muestra al inicio de cada página del sitio web. Contiene una sección estática (siempre visible), .Header-static, y una activable (como un toggle), .Header-megamenu.
+-->
     <header class="Header">
-
+        <!-- Sección estática -->
         <div class="Header-static">
+            <!-- Navegación secundaria fija -->
             <nav class="Header-utility">
                 <ul class="Header-utility-wrapper">
                     <li class="Header-utility-item">
@@ -55,6 +69,8 @@
                             </svg>
                         </a>
                     </li>
+                    <!-- Selector de idioma del sitio web -->
+                    <!-- FINISH: crear su funcionalidad real a modo de lista de selección desplegable -->
                     <li class="Header-utility-item">
                         <a class="Link-s" title="Selección de idioma" href="#">
                             <p class="Link-s-label">Español</p>
@@ -66,9 +82,10 @@
                     </li>
                 </ul>
             </nav>
-
+            <!-- Navegación principal fija -->
             <nav class="Header-main">
                 <ul class="Header-main-wrapper">
+                    <!-- Logo principal del sitio web/institución, que enlaza con la página principal -->
                     <li class="Header-main-logo">
                         <h1 class="Header-main-h1">
                             <a class="Logo-m" title="Universidad de La Laguna" aria-label="Volver a la página de Inicio" href="index.html">
@@ -76,6 +93,7 @@
                             </a>
                         </h1>
                     </li>
+                    <!-- Pestañas/secciones de navegación principales del sitio web. Su visualización y acceso será fijo hasta los 1200px de ancho. A partir de los 1200px, este elemento solo será accesible a través del menú para pantallas más pequeñas (.Header--hambur) -->
                     <li class="Header-main-menu">
                         <ul class="Header-menu">
                             <li class="Header-menu-link">
@@ -120,7 +138,10 @@
                             </li>
                         </ul>
                     </li>
+                    <!-- Botones de acción variables para la funcionalidad de esta Cabecera -->
                     <li class="Header-main-action">
+                        <!-- Buscador global del sitio web -->
+                        <!-- FINISH: crear su funcionalidad real -->
                         <div class="Header-action-button Header--search">
                             <button class="Button-icon" title="Buscador global" aria-label="Buscador global">
                                 <svg class="Icon-l" viewBox="0 0 24 24"
@@ -130,6 +151,7 @@
                                 </svg>
                             </button>
                         </div>
+                        <!-- Botón para cerrar el Megamenú -->
                         <div class="Header-action-button Header--close">
                             <button class="Button-icon" title="Cerrar menú" aria-label="Cerrar menú">
                                 <svg class="Icon-l" viewBox="0 0 24 24"
@@ -139,6 +161,7 @@
                                 </svg>
                             </button>
                         </div>
+                        <!-- Botón para abrir la lista de pestañas/secciones de la navegación principal (.Header-main-menu) y el Megamenú (.Header-megamenu) en pantallas pequeñas -->
                         <div class="Header-action-button Header--hambur isActive">
                             <button class="Button-icon" title="Abrir menú" aria-label="Abrir menú">
                                 <svg class="Icon-l" viewBox="0 0 24 24"
@@ -152,14 +175,23 @@
                 </ul>
             </nav>
         </div>
-
+        <!--
+            Navegación principal no fija
+            Descripción: Debe ser solicitada haciendo click a través de .Header-menu-link para poder acceder
+        -->
         <nav class="Header-megamenu">
+            <!-- Sección/pestaña en lo referido a la institución en sí misma -->
             <section class="Megamenu-section Megamenu--university">
+                <!-- 
+                    Botón de volver para atrás
+                    Descripción: Solo visible en las pantallas pequeñas. Permite volver al listado .Header-main-menu tras acceder a cualquier .Megamenu-section
+                -->
                 <button class="Button-icon Header--back" title="Vovler para atrás" aria-label="Vovler para atrás">
                     <svg class="Icon-m">
                         <use href="#arrow-left"></use>
                     </svg>
                 </button>
+                <!-- Organización de enlaces de interés relacionados con dich sección -->
                 <div class="Megamenu-main">
                     <div class="Megamenu-content">
                         <nav class="Megamenu-column">
@@ -318,6 +350,7 @@
                             </ul>
                         </nav>
                     </div>
+                    <!-- Área adicional para promociones internas y decoración visual -->
                     <div class="Megamenu-media">
                         <div class="Megamenu-media-wrapper">
                             <article class="Megamenu-promo">
@@ -341,12 +374,15 @@
                     </div>
                 </div>
             </section>
+            <!-- Sección/pestaña en lo referido a la oferta educativa de la institución -->
             <section class="Megamenu-section Megamenu--studies">
+                <!-- Botón de volver para atrás -->
                 <button class="Button-icon Header--back" title="Vovler para atrás" aria-label="Vovler para atrás">
                     <svg class="Icon-m">
                         <use href="#arrow-left"></use>
                     </svg>
                 </button>
+                <!-- Organización de enlaces de interés relacionados con dich sección -->
                 <div class="Megamenu-main">
                     <div class="Megamenu-content">
                         <nav class="Megamenu-column">
@@ -505,6 +541,7 @@
                             </ul>
                         </nav>
                     </div>
+                    <!-- Área adicional para promociones internas y decoración visual -->
                     <div class="Megamenu-media">
                         <div class="Megamenu-media-wrapper">
                             <article class="Megamenu-promo">
@@ -527,12 +564,15 @@
                     </div>
                 </div>
             </section>
+            <!-- Sección/pestaña en lo referido a la labor investigadora de la institución -->
             <section class="Megamenu-section Megamenu--research">
+                <!-- Botón de volver para atrás -->
                 <button class="Button-icon Header--back" title="Vovler para atrás" aria-label="Vovler para atrás">
                     <svg class="Icon-m">
                         <use href="#arrow-left"></use>
                     </svg>
                 </button>
+                <!-- Organización de enlaces de interés relacionados con dich sección -->
                 <div class="Megamenu-main">
                     <div class="Megamenu-content">
                         <nav class="Megamenu-column">
@@ -676,6 +716,7 @@
                             </ul>
                         </nav>
                     </div>
+                    <!-- Área adicional para promociones internas y decoración visual -->
                     <div class="Megamenu-media">
                         <div class="Megamenu-media-wrapper">
                             <article class="Megamenu-promo">
@@ -698,12 +739,15 @@
                     </div>
                 </div>
             </section>
+            <!-- Sección/pestaña en lo referido a la colaboración internacional de la institución -->
             <section class="Megamenu-section Megamenu--international">
+                <!-- Botón de volver para atrás -->
                 <button class="Button-icon Header--back" title="Vovler para atrás" aria-label="Vovler para atrás">
                     <svg class="Icon-m">
                         <use href="#arrow-left"></use>
                     </svg>
                 </button>
+                <!-- Organización de enlaces de interés relacionados con dich sección -->
                 <div class="Megamenu-main">
                     <div class="Megamenu-content">
                         <nav class="Megamenu-column">
@@ -852,6 +896,7 @@
                             </ul>
                         </nav>
                     </div>
+                    <!-- Área adicional para promociones internas y decoración visual -->
                     <div class="Megamenu-media">
                         <div class="Megamenu-media-wrapper">
                             <article class="Megamenu-promo">
@@ -874,12 +919,15 @@
                     </div>
                 </div>
             </section>
+            <!-- Sección/pestaña en lo referido a la comunidad socioculltural de la institución -->
             <section class="Megamenu-section Megamenu--uniLife">
+                <!-- Botón de volver para atrás -->
                 <button class="Button-icon Header--back" title="Vovler para atrás" aria-label="Vovler para atrás">
                     <svg class="Icon-m">
                         <use href="#arrow-left"></use>
                     </svg>
                 </button>
+                <!-- Organización de enlaces de interés relacionados con dich sección -->
                 <div class="Megamenu-main">
                     <div class="Megamenu-content">
                         <nav class="Megamenu-column">
@@ -1028,6 +1076,7 @@
                             </ul>
                         </nav>
                     </div>
+                    <!-- Área adicional para promociones internas y decoración visual -->
                     <div class="Megamenu-media">
                         <div class="Megamenu-media-wrapper">
                             <article class="Megamenu-promo">
@@ -1054,10 +1103,18 @@
 
     </header>
 
-
+<!--
+    Contenido principal de la página de inicio
+    Descripción: Agrupación de varios componentes y bloques que permiten presentar el contenido más relevante para el usuario nada más acceder al sitio web
+-->
     <main>
+        <!--
+            Encabezado de la página principal
+            Descripción: A modo de promoción interna, contiene una imagen principal, un pequeño texto sobre la noticia, unas etiquetas de categorías y un enlace de acceso a su página de artículo
+        -->
         <div class="Hero">
             <article class="Hero-article">
+                <!-- Contenido informativo de la noticia -->
                 <div class="Hero-article-content">
                     <div class="Hero-article-info">
                         <ul class="Hero-article-tags">
@@ -1084,6 +1141,7 @@
                             individuales.
                         </p>
                     </div>
+                    <!-- Enlace de acceso al artículo -->
                     <a class="Button-m" href="#">
                         <p class="Button-m-label">Leer el artículo</p>
                         <svg class="Icon-m">
@@ -1091,15 +1149,20 @@
                         </svg>
                     </a>
                 </div>
+                <!-- Imagen de portada de la noticia -->
                 <picture class="Hero-article-media">
                     <source media="(min-width: 1200px)" srcset="assets/media/dia-corazon1440.webp">
                     <source media="(min-width: 768px)" srcset="assets/media/dia-corazon1200.webp">
+                    <!-- El atributo 'fetchpriority="high"' se asegura de que el navegador descargue la imagen con mayor urgencia que otros elementos similares -->
                     <img class="Hero-article-img" src="assets/media/dia-corazon768.webp" alt="Grupo de cinco personas, sonriendo y posando de pie al aire libre en una plaza con vegetación al fondo. Destaca una persona con sombrero beige y otra con vestido largo rosa estampado." fetchpriority="high">
                 </picture>
             </article>
         </div>
 
-
+        <!--
+        Navegación rápida adicional
+        Descripción: Menú con los enlaces útiles más frecuentados por los usuarios del sitio web. Desde el portal de servicios hasta el 'onboarding' para futuros alumnos
+        -->
         <nav class="Quickmenu">
             <ul class="Quickmenu-wrapper">
                 <li class="Quickmenu-item">
@@ -1137,8 +1200,12 @@
             </ul>
         </nav>
 
-
+        <!--
+        Sección de portafolio a modo de vista previa o 'quick access'
+        Descripción: Permite acceder directamente a la oferta educativa de la institución y echar un vistazo rápido a alguno de los trabajos finales elaborados por los alumnos y/o ex-alumnos de la misma. Promoción de la oferta y el resultado
+        -->
         <div class="Portfolio">
+            <!-- Menú rápido de la oferta educativa -->
             <nav class="Portfolio-offer">
                 <h2 class="Offer-title">Estudia en la ULL</h2>
                 <ul class="Offer-nav">
@@ -1184,21 +1251,26 @@
                     </li>
                 </ul>
             </nav>
+            <!-- Carroussel automático e interactivo con hasta 5 trabajos finales realizados por el Alumni de la universidad (promoción a través de solicitud explícita) -->
             <div class="Portfolio-projects">
                 <h2 class="Projects-title">Proyectos destacados</h2>
                 <div class="Projects-wrapper">
                     <div class="Projects-nav">
+                        <!-- Control y navegador del carroussel -->
                         <nav class="Page-short">
+                            <!-- Enlace directo al Repositorio Institucional de la ULL (RIULL) -->
                             <a class="Button-m Button-m--secondary" title="Página web del Respositorio Institucional de la ULL" href="#">
                                 <p class="Button-m-label">Acceder al RIULL</p>
                                 <svg class="Icon-m">
                                     <use href="#arrow-up-right"></use>
                                 </svg>
                             </a>
+                            <!-- Contador/indicador en vivo de la navegación -->
                             <div class="Page-count">
                                 <span class="Page-span Page-span--actual">1</span> /
                                 <span class="Page-span Page-span--total">5</span>
                             </div>
+                            <!-- Controlador manual sencillo (izquierda o derecha) -->
                             <div class="Page-control">
                                 <button class="Page-btn Page-btn--prev" title="Vovler para atrás" aria-label="Vovler para atrás">
                                     <svg class="Icon-m">
@@ -1212,10 +1284,13 @@
                                 </button>
                             </div>
                         </nav>
+                        <!-- Barra de estado automática que indica el progreso del temporizador (7s) -->
                         <div class="Status-bar"></div>
                     </div>
+                    <!-- Carroussel -->
                     <div class="Carroussel">
                         <div class="Carroussel-wrapper">
+                            <!-- Tarjetas contenedoras de los trabajos incluidos en el carroussel -->
                             <article class="Card-a Carroussel-img">
                                 <div class="Card-a-media">
                                     <picture class="Card-a-pic"><img class="Card-a-img" src="assets/media/proyecto-regional.webp" alt="Primer plano de las manos de una persona sosteniendo una pequeña planta verde con raíces expuestas, lista para trasplantar sobre una jardinera negra con tierra, hojas verdes y tomates cherry." loading="lazy"></picture>
@@ -1316,16 +1391,23 @@
             </div>
         </div>
 
-
+        <!--
+        Banner 'full-width' de promoción cultural interna
+        Descripción: Sección llamativa con la que poder promocionar diferentes eventos/actos programados en la agenda general (promoción a través de solicitud explícita o, en su defecto, aquel evento con menor inscripciones)
+        -->
         <section class="Promo">
             <article class="Promo-article">
                 <div class="Promo-wrapper">
+                    <!-- Fechas del evento -->
                     <div class="Badge-l">
                         <p class="Badge-l-label">4-6 noviembre</p>
                     </div>
+                    <!-- Título -->
                     <h4 class="Promo-title">Géneros migrantes, sexilios y masculinidades</h4>
+                    <!-- Subtítulo -->
                     <p class="Promo-body">II Congreso Internacional e Interdisciplinario Vidas (In)Vivibles
                     </p>
+                    <!-- Enlace directo al artículo -->
                     <a class="Button-m" href="#">
                         <p class="Button-m-label">Más información</p>
                         <svg class="Icon-m">
@@ -1333,23 +1415,31 @@
                         </svg>
                     </a>
                 </div>
+                <!-- Imagen decorativa estilizada de acuerdo con la identidad visual del sitio web (cohesión visual) -->
                 <picture class="Promo-media">
-                    <img src="assets/art/escuela-tecnología.webp" alt="Ilustración gráfica en dos tonos, rojo y amarillo, que muestra en perspectiva contrapicada la fachada moderna de un edificio con grandes ventanales y una estructura vertical en el lado derecho." class="Promo-media-img" loading="lazy">
+                    <img src="assets/art/escuela-tecnologia.webp" alt="Ilustración gráfica en dos tonos, rojo y amarillo, que muestra en perspectiva contrapicada la fachada moderna de un edificio con grandes ventanales y una estructura vertical en el lado derecho." class="Promo-media-img" loading="lazy">
                 </picture>
             </article>
             </div>
             </div>
         </section>
 
-
+        <!--
+        Presentación destacada de la misión institucional
+        Descripción: Oportunidad para promocionar la identidad institucional sin fricción de flujo (sin clicks o interacciones requeridas para llegar a la información)
+        -->
         <section class="Mission">
+            <!-- Imagen principal que destaque a la comunidad que conforma la institución -->
             <picture class="Mission-media">
                 <source media="(min-width: 768px)" srcset="assets/media/dia-agricultura480.webp">
                 <source media="(min-width: 480px)" srcset="assets/media/dia-agricultura400.webp">
                 <img class="Mission-media-img" src="assets/media/dia-agricultura000.webp" alt="Tres personas, posando sonrientes en un jardín rodeado de árboles y cactus. Una viste con camiseta gris, otra en el centro, con blusa estampada beige y negra, y la de la derecha, con blusa roja." loading="lazy">
             </picture>
+            <!-- Información destacada -->
             <div class="Mission-info">
+                <!-- Mensaje inspirador -->
                 <h3 class="Mission-title">Desde ocho pequeñas islas, respondemos preguntas enormes</h3>
+                <!-- Estadísticas institucionales -->
                 <ul class="Mission-stats">
                     <li class="Mission-stats-item">
                         <span class="Mission-stats-number">300+</span>
@@ -1364,6 +1454,7 @@
                         <span class="Mission-stats-label">Planeta por<br>transformar</span>
                     </li>
                 </ul>
+                <!-- Enlace directo al Portal de investigación -->
                 <a class="Button-m Button-m--secondary" title="Página web de Investigación" href="#">
                     <p class="Button-m-label">Nuestra labor investigadora</p>
                     <svg class="Icon-m">
@@ -1373,8 +1464,12 @@
             </div>
         </section>
 
-
+        <!--
+        Promoción rápida de los próximos eventos culturales
+        Descripción: Galería o 'slider' nativo sencillo compuesto por tarjetas uniformes presentando los próximos 6 eventos en la agenda cultural
+        -->
         <section class="Agenda">
+            <!-- Enalce directo a la página de la Agenda -->
             <div class="Agenda-link">
                 <a class="Button-m" title="Página web de la Agenda Cultural de la ULL" href="#">
                     <p class="Button-m-label">Acceder a la Agenda</p>
@@ -1385,7 +1480,9 @@
             </div>
             <div class="Agenda-content">
                 <h2 class="Agenda-title">Próximos eventos</h2>
+                <!-- Galería -->
                 <div class="Agenda-galery">
+                    <!-- Tarjeta contenedora con los detalles más importantes del evento: imagend e interés, botón de enlace al artículo completo, fechas y título -->
                     <article class="Card-b">
                         <div class="Card-b-media">
                             <picture class="Card-b-pic"><img class="Card-b-img" src="assets/media/living-lab.webp" alt="Un hombre con gafas habla frente a un atril transparente con el logo de la Universidad de La Laguna y banderas detrás. A su lado, una mujer de cabello rizado lo escucha con los brazos cruzados." loading="lazy"></picture>
@@ -1476,8 +1573,12 @@
             </div>
         </section>
 
-
+        <!--
+        Vista rápida sobre las últimas noticias institucionales
+        Descripción: sección compuesta por dos columnas, cada una con 3 enlaces de interés diseñados a partir de la fecha, el título y un incono alusivo
+        -->
         <section class="Blog">
+            <!-- Enlace directo a la págian del blog -->
             <div class="Blog-link">
                 <a class="Button-m" title="Página web del Blog institucional de la ULL" href="#">
                     <p class="Button-m-label">Acceder al Blog</p>
@@ -1562,7 +1663,9 @@
             </div>
         </section>
 
+        <!-- Botón simple 'back-to-top' -->
         <div class="Back-top">
+            <!-- La dirección '#Top-button' permite que este botón enlace con el ancla invisible .Top-button -->
             <a class="Button-icon Button-icon--top" title="Volver rápido al principio de la página" aria-label="Volver rápido al principio de la página" href="#Top-button">
                 <svg class="Icon-l" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
                     <path
@@ -1595,20 +1698,30 @@
 
     </main>
 
-
+<!--
+    Pie de página global del sitio web
+    Descripción: Navegación fija al final cada página del sitio web, equipada con una sección principal y una adicional.
+-->
     <footer class="Footer">
+        <!-- Sección principal dividida en 3 columnas -->
         <nav class="Footer-main">
             <div class="Footer-main-wrapper">
+                <!-- Columna 1 principal -->
                 <div class="Footer-main-left">
+                    <!-- Logo principal del sitio web/institución, que enlaza con la página principal -->
                     <a class="Logo-l" title="Universidad de La Laguna" aria-label="Volver a la página de Inicio" href="index.html">
                         <picture class="Logo-media"><img class="Logo-img" src="assets/marca/logo-blanco.webp" alt="Logo ULL"></picture>
                     </a>
+                    <!-- Dirección principal de la institución -->
                     <p class="Footer-address">Pabellón de Gobierno, C/ Padre Herrera S/N<br>Apartado Postal
-                        456<br>38200, San Cristóbal de La Laguna<br>Santa Cruz de Tenerife - España</p>
+                        456<br>38200, San Cristóbal de La Laguna<br>Santa Cruz de Tenerife - España
+                    </p>
+                    <!-- Horarios operativos -->
                     <div class="Footer-time">
                         <span class="Footer-time-days">Lunes a Viernes</span>
                         <span class="Footer-time-hours">8:00h - 21:00h</span>
                     </div>
+                    <!-- Lista de perfiles en diversas redes sociales -->
                     <ul class="Footer-rrss">
                         <li class="Footer-rrss-link">
                             <a class="Footer-rrss-icon" title="Acceder al perfil en Facebook" aria-label="Acceder al perfil en Facebook"
@@ -1685,15 +1798,18 @@
                             </a>
                         </li>
                     </ul>
+                    <!-- Contacto por correo electrónico -->
                     <a class="Footer-contact-link" title="Correo electrónico del Servicio de Información"
                         href="mailto:sioinfo@ull.es">
                         <span class="Footer-contact-label">sioinfo@ull.es</span>
                     </a>
+                    <!-- Contacto por número de teléfono -->
                     <a class="Footer-contact-link" title="Número de teléfono del Servicio de Información"
                         href="tel:+34922319000">
                         <span class="Footer-contact-label">+34 922 31 90 00</span>
                     </a>
                 </div>
+                <!-- Columna secundaria que contiene enlaces de interés -->
                 <div class="Footer-main-column">
                     <h2 class="Footer-column-title">Servicios</h2>
                     <ul class="Footer-column-menu">
@@ -1754,6 +1870,7 @@
                         </li>
                     </ul>
                 </div>
+                <!-- Columna secundaria que contiene enlaces de interés -->
                 <div class="Footer-main-column">
                     <h2 class="Footer-column-title">Centros y Equipos</h2>
                     <ul class="Footer-column-menu">
@@ -1801,12 +1918,14 @@
                 </div>
             </div>
         </nav>
-
+        <!-- Sección adicional organizada en una sola fila -->
         <nav class="Footer-utility">
             <ul class="Footer-utility-wrapper">
+                <!-- Créditos y derechos legales del sitio web -->
                 <li class="Footer-utility-item">
                     <p class="Footer-utility-credits">Univesidad de La Laguna ©2026. Todos los derechos reservados</p>
                 </li>
+                <!-- Lista de enlaces de interés secundarios -->
                 <li class="Footer-utility-item">
                     <ul class="Footer-utility-list">
                         <li class="Footer-utility-link">

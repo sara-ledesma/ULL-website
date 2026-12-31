@@ -1,10 +1,22 @@
-/* RESET *************************/
+/* ––––––––––––––––––––––––––––
+biblioteca.css
+- Reset / Normalizar
+- Variables
+- Tipografías
+- Componentes y elementos globales
+- Header
+- Megamenú
+- Footer
+–––––––––––––––––––––––––––– */
+
+/* RESET –––––––––––––––––––––––*/
 :root {
     font-size: 100%;
     font-family: system-ui, sans-serif;
     scroll-behavior: smooth;
 
-    /* VARIABLES - COLORES ************/
+    /* VARIABLES - COLORES ––––––––––––––––––*/
+    /* BRANDING principal */
     --color-primary: #5C068C;
     --color-secondary: #FFFFFF;
     --color-accent: #E5D4FF;
@@ -14,7 +26,7 @@
     --color-disabled1: #DDDDDD;
     --color-disabled2: #8B8B8B;
     --color-bg: #FFF8E8;
-
+    /* GRÁFICOS secundario */
     --color-media-green: #0E963F;
     --color-media-lime: #E5FD7E;
     --color-media-canary: #f4e26d;
@@ -30,7 +42,7 @@
     --color-media-rock: #b4c6db;
 
 
-    /* VARIABLES - TIPOGRAFIAS ********/
+    /* VARIABLES - TIPOGRAFIAS ––––––––––––––-*/
     --typo-subbody: .875rem;
     --typo-body: 1rem;
     --typo-h6: 1.25rem;
@@ -44,11 +56,11 @@
     --typo-hero: 6rem;
     --typo-ultrahero: 9rem;
 
-    /* VARIABLES - ESTILOS ********/
+    /* VARIABLES - ESTILOS –––––––––––––––––––*/
     --border-width-1: 1px;
 }
 
-/* BACK-UP TYPOGRAPHIES  */
+/* BACK-UP TIPOGRAFÍAS ––––––––––––––––––––––––––––––––––––––––––––––––––––––––––––––––––*/
 
 /* inter-tight-300 - latin */
 @font-face {
@@ -222,8 +234,7 @@
 }
 
 
-
-
+/* RESET PRO ESTÁNDAR ––––––––––––––––––––––––––*/
 *,
 *::before,
 *::after {
@@ -366,35 +377,34 @@ body {
     font-smooth: always;
     -webkit-font-smoothing: antialiased;
     -moz-osx-font-smoothing: grayscale;
+
+    /* AÑADIDO –––––––––––––––––––––––––––––––––––––––*/
     text-wrap: balance;
     word-break: keep-all;
 
-    /* AÑADIDO */
     background-color: var(--color-primary);
 
     position: relative;
     z-index: 0;
 }
 
-/* ESTILOS CONSTANTES **************/
+/* ESTILOS CONSTANTES –––––––––––––––––––*/
 main {
     background-color: var(--color-bg);
     position: relative;
     z-index: 0;
 }
 
-
-/* PROPIEDADES de Ctrl+C y Ctrl+V ******
+/* PROPIEDADES de rápido Ctrl+C y Ctrl+V –––––––––––––––––––––––––––
 
 font-family: "Special Gothic Expanded One", sans-serif;
 font-family: "Inter Tight", sans-serif;
 font-family: "Montserrat", sans-serif;
 
-*/
+–––––––––––––––––––––––––––––––––––––––––––––––––––––––––– */
 
 
-
-/* LOGO **************************/
+/* LOGO –––––––––––––––*/
 
 .Logo-m {
     width: 10.25rem;
@@ -405,8 +415,7 @@ font-family: "Montserrat", sans-serif;
 }
 
 
-
-/* ICONOS ************************/
+/* ICONOS –––––––––––––*/
 
 .Icon-s {
     width: 1rem;
@@ -434,8 +443,13 @@ font-family: "Montserrat", sans-serif;
 
 
 
-/* LINKS & INDICATORS *************************/
+/* LINKS Y NAVEGACIÓN –––––––––––––––––––––––––––––*/
 
+/*––––––– Link-X –––––*/
+/*  Descripción: estilos para enlaces simples (no botones)
+    Estructura: 
+        - Link-X-label
+*/
 .Link-s {
     display: flex;
     flex-flow: row nowrap;
@@ -517,6 +531,12 @@ font-family: "Montserrat", sans-serif;
     }
 }
 
+/*––––––– Navigation –––––*/
+/*  Descripción: estilo para la ruta de navegación interna
+    Estructura: 
+        - Navigation-link
+            - Navigation-label
+*/
 .Navigation{
     width: 100%;
     padding: 2rem 7.5rem;
@@ -557,8 +577,13 @@ font-family: "Montserrat", sans-serif;
 
 
 
-/* BOTONES y BADGES *****************/
+/* BOTONES y BADGES –––––––––––––––––––––––––––––*/
 
+/*––––––– Button-icon –––––*/
+/*  Descripción: estilo para botones solo con iconos
+    Estructura: 
+        - Icon-X
+*/
 .Button-icon {
     background-color: var(--color-primary);
     padding: .75rem;
@@ -635,6 +660,14 @@ font-family: "Montserrat", sans-serif;
         }
     }
 }
+
+
+/*––––––– Button-X –––––*/
+/*  Descripción: estilos para botones estándar (texto + icono)
+    Estructura: 
+        - Button-X-label
+        - Icon-X
+*/
 
 .Button-m {
     background-color: var(--color-primary);
@@ -935,6 +968,11 @@ font-family: "Montserrat", sans-serif;
     }
 }
 
+/*––––––– Badge-X –––––*/
+/*  Descripción: estilos para 'pills'
+    Estructura: 
+        - Badge-X-label
+*/
 .Badge-m {
     width: fit-content;
     background-color: var(--color-alert);
@@ -965,8 +1003,15 @@ font-family: "Montserrat", sans-serif;
 
 
 
-/* COMPONENTES ******************/
+/* CONTROLADOR Y BARRA DE ESTADO –––––––––––––––––––––––––––––––––*/
 
+/*––––––– Page-short –––––*/
+/*  Descripción: estilo para controles de componentes interactivos
+    Estructura: 
+        - Page-control
+            - Icon-X
+        - Page-count
+*/
 .Page-short {
     width: fit-content;
     background-color: var(--color-primary);
@@ -1031,13 +1076,29 @@ font-family: "Montserrat", sans-serif;
     transform-origin: left;
     transform: scaleX(0%);
 
-
     &.isTransform{
         transition: all 7s linear;
         transform: scaleX(100%);
     }
 }
 
+
+/* TARJETAS –––––––––––––––––––––––––––––––*/
+
+/*––––––– Card-X –––––*/
+/*  Descripción: estilos para tarjetas contenedoras uniformes
+    Estructura: 
+        - Card-X-media
+            - Card-X-pic
+                - Card-X-img
+            - Button-X / Button-icon
+            - Badge-X
+        - Card-X-info
+            - Card-X-list / Card-X-...
+                - Card-X-...
+            - Card-X-title
+            - Card-X-...
+*/
 .Card-a {
     display: flex;
     flex-flow: column nowrap;
@@ -1254,6 +1315,7 @@ font-family: "Montserrat", sans-serif;
     }
 
     .Card-b-info {
+
         .Card-b-list {
             display: flex;
             flex-flow: row wrap;
@@ -1277,7 +1339,6 @@ font-family: "Montserrat", sans-serif;
     }
 }
 
-/* PROFES */
 .Card-c {
     min-width: 18rem;
     max-width: 19rem;
@@ -1373,6 +1434,21 @@ font-family: "Montserrat", sans-serif;
     }
 }
 
+
+
+/* BANNER PROMOCIONAL –––––––––––––––––––––––––––––––*/
+
+/*––––––– Promo –––––*/
+/*  Descripción: estilo para banner 'full-width' promocional
+    Estructura: 
+        - Promo-article
+            - Promo-wrapper
+                - Badge-X
+                - Promo-title
+                - Promo-body
+            - Promo-media
+                - Promo-media-img
+*/
 .Promo {
     width: 100%;
 
@@ -1518,6 +1594,17 @@ font-family: "Montserrat", sans-serif;
     }
 }
 
+
+/* ENLACES PREVIEW –––––––––––––––––––––––––––––––––––*/
+
+/*––––––– Preview-X –––––*/
+/*  Descripción: estilos para enlaces sin imágenes de lectura rápida
+    Estructura: 
+        - Preview-X-info
+            - Preview-X-sub
+            - Preview-X-title
+        - Icon-X
+*/
 .Preview-m {
     width: 100%;
     padding: 1.25rem 1.25rem 1.25rem 2.5rem;
@@ -1650,15 +1737,36 @@ font-family: "Montserrat", sans-serif;
     }
 }
 
+
+/* LIBRERÍA SVG HIDDEN EN HTML –––––––––––––*/
+
 .Svg-library{
     display: none;
 }
 
 
 
-/* HEADER ***********************/
+/* HEADER –––––––––––––––––––––––––––––––––––––*/
 
-
+/*––––––– Header –––––*/
+/*  Descripción: estilo para la cabecera global
+    Estructura: 
+        - Header-static
+            - Header-utility
+                - Header-utility-wrapper
+            - Header-main
+                - Header-main-wrapper
+                    - Header-main-logo
+                    - Header-main-menu
+                        - Header-menu
+                            - Header-menu-link
+                                - Button-m--menu
+                    - Header-main-action
+                        - Header-action-button
+                            - Button-icon
+                        - Header--close
+                        - Header--hambur
+*/
 .Header {
     width: 100%;
 
@@ -1969,8 +2077,27 @@ font-family: "Montserrat", sans-serif;
 
 
 
-/* MEGAMENÚ *********************/
+/* MEGAMENÚ –––––––––––––––––––––––––––––––––––––––––*/
 
+/*––––––– Header-Megamenu –––––*/
+/*  Descripción: estilo para el megamenú global
+    Estructura: 
+        - Megamenu-section
+            - Button-icon
+            - Megamenu-main
+                - Megamenu-content
+                    - Megamenu-column
+                        - Megamenu-column-title
+                        - Megamenu-column-menu
+                - Megamenu-media
+                    - Megamenu-media-wrapper
+                        - Megamenu-promo
+                            - Megamenu-promo-info
+                                - Megamenu-promo-title
+                                - Megamenu-promo-body
+                        - Megamenu-media-pic
+                            - Megamenu-media-img
+*/
 .Header {
 
     .Header-megamenu {
@@ -2420,8 +2547,30 @@ font-family: "Montserrat", sans-serif;
 
 
 
-/* FOOTER ***********************/
+/* FOOTER –––––––––––––––––––––––––––––––––––––––––––––*/
 
+/*––––––– Footer –––––*/
+/*  Descripción: estilo para el pie de página global
+    Estructura: 
+        - Footer-main
+            - Footer-main-wrapper
+                - Footer-main-left
+                    - Footer-address
+                    - Footer-time
+                        - Footer-time-days
+                        - Footer-time-hours
+                    - Footer-rrss
+                        - Footer-rrss-link
+                    - Footer-contact-link
+                - Footer-main-column
+                    - Footer-column-title
+                    - Footer-column-menu
+        - Footer-utility
+            - Footer-utility-wrapper
+                - Footer-utility-item
+                    - Footer-utility-credits
+                    - Footer-utility-list
+*/
 .Footer {
     width: 100%;
     background-color: var(--color-primary);
